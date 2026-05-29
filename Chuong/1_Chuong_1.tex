@@ -1,0 +1,450 @@
+% !TeX root = ../main.tex
+
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Tổng quan về sinh khối và năng lượng sinh khối}
+
+Sinh khối (biomass) là thuật ngữ chỉ toàn bộ các vật chất hữu cơ có nguồn gốc từ thực vật, động vật và vi sinh vật, được hình thành thông qua quá trình quang hợp hoặc các chuỗi chuyển hóa sinh học. Trong lĩnh vực năng lượng, sinh khối được hiểu cụ thể hơn là các nguồn vật liệu hữu cơ có thể sử dụng làm nhiên liệu hoặc nguyên liệu để sản xuất năng lượng, bao gồm gỗ và các sản phẩm từ gỗ, phụ phẩm nông nghiệp, chất thải từ chế biến thực phẩm, cũng như các loại cây trồng năng lượng chuyên dụng \cite{Basu2018}. Khác với nhiên liệu hóa thạch, sinh khối được coi là nguồn năng lượng tái tạo bởi chu trình cacbon của nó mang tính trung hòa: lượng \ce{CO2} giải phóng khi đốt cháy hoặc phân hủy sinh khối xấp xỉ bằng lượng \ce{CO2} mà thực vật đã hấp thụ từ khí quyển trong quá trình sinh trưởng.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/biomass-energy-source.png}
+    \caption{Phân loại và thành phần chính của sinh khối}
+    \label{fig:phan_loai_sinh_khoi}
+\end{figure}
+
+Việt Nam là quốc gia nông nghiệp nhiệt đới với nguồn sinh khối phong phú và đa dạng. Theo các nghiên cứu đánh giá tiềm năng, tổng lượng phụ phẩm nông nghiệp hàng năm của Việt Nam ước tính đạt khoảng 80--100 triệu tấn, trong đó phần lớn là rơm rạ, trấu, bã mía, vỏ cà phê, cành cây và gỗ phế thải \cite{Benova2021}. Riêng sản lượng trấu hàng năm đạt khoảng 8--9 triệu tấn, tập trung chủ yếu tại khu vực Đồng bằng sông Cửu Long. Vỏ cà phê cũng là nguồn sinh khối dồi dào với sản lượng khoảng 0,5--0,8 triệu tấn mỗi năm, phân bố chủ yếu tại các tỉnh Tây Nguyên. Trong bối cảnh nhu cầu năng lượng ngày càng tăng và yêu cầu giảm phát thải khí nhà kính trở nên cấp thiết, việc khai thác và chuyển đổi nguồn sinh khối dồi dào này thành các dạng năng lượng hữu ích mang ý nghĩa chiến lược quan trọng đối với an ninh năng lượng và phát triển bền vững của đất nước.
+
+Sinh khối có thể được phân loại theo nhiều tiêu chí khác nhau. Xét theo nguồn gốc, sinh khối bao gồm bốn nhóm chính: sinh khối từ gỗ (wood biomass) gồm thân cây, cành cây, vỏ cây và mùn cưa; sinh khối từ phụ phẩm nông nghiệp (agricultural residues) gồm rơm rạ, trấu, bã mía, vỏ cà phê và lõi ngô; sinh khối từ cây trồng năng lượng (energy crops) gồm cỏ voi, keo và bạch đàn; và sinh khối từ chất thải hữu cơ gồm phân gia súc, bùn thải và rác thải sinh hoạt hữu cơ. Xét về thành phần hóa học, phần lớn sinh khối lignocellulose được cấu thành từ ba thành phần chính là cellulose (\ce{(C6H10O5)_n}, chiếm 30--50\% khối lượng khô), hemicellulose (chiếm 20--35\%) và lignin (chiếm 15--30\%). Tỷ lệ ba thành phần này thay đổi đáng kể giữa các loại sinh khối và ảnh hưởng trực tiếp đến đặc tính nhiệt phân cũng như phân bố sản phẩm đầu ra.
+
+\section{Đặc tính nhiên liệu sinh khối}
+
+\subsection{Phân tích thành phần công nghệ và phân tích nguyên tố}
+
+Để đánh giá khả năng sử dụng sinh khối làm nguyên liệu cho quá trình nhiệt phân, việc xác định các đặc tính nhiên liệu thông qua phân tích thành phần công nghệ (proximate analysis) và phân tích nguyên tố (ultimate analysis) là bước quan trọng đầu tiên. Phân tích thành phần công nghệ cung cấp thông tin về bốn thành phần cơ bản của nhiên liệu gồm độ ẩm (Moisture Content -- MC), chất bốc (Volatile Matter -- VM), cacbon cố định (Fixed Carbon -- FC) và tro (Ash). Phân tích nguyên tố xác định hàm lượng phần trăm theo khối lượng của các nguyên tố chính gồm cacbon (C), hydro (H), oxy (O), nitơ (N) và lưu huỳnh (S) trong nhiên liệu \cite{Kan2016}.
+
+Sinh khối nói chung có hàm lượng chất bốc cao (thường từ 65--85\% theo khối lượng khô), hàm lượng cacbon cố định thấp hơn nhiên liệu hóa thạch (10--25\%), và hàm lượng tro thay đổi trong phạm vi rất rộng tùy thuộc vào loại sinh khối. Hàm lượng oxy trong sinh khối thường rất cao (30--45\%) so với nhiên liệu hóa thạch, điều này ảnh hưởng trực tiếp đến nhiệt trị của nhiên liệu. Bảng~\ref{tab:proximate} và Bảng~\ref{tab:ultimate} trình bày kết quả phân tích thành phần công nghệ và phân tích nguyên tố của bốn loại sinh khối được xem xét trong bài tập lớn này, được tổng hợp từ cơ sở dữ liệu sinh khối Phyllis2 và các nghiên cứu thực nghiệm liên quan \cite{Basu2018, Kan2016}.
+
+\begin{table}[htbp]
+\centering
+\caption{Phân tích thành phần công nghệ của các loại sinh khối \cite{Basu2018, Kan2016}}
+\label{tab:proximate}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Loại sinh khối} & \textbf{VM$^a$ (\%)} & \textbf{FC$^a$ (\%)} & \textbf{Tro$^a$ (\%)} & \textbf{MC$^b$ (\%)} \\
+\midrule
+Gỗ (hỗn hợp) & 76,0 & 17,5 & 1,5 & 5,0 \\
+Cành cây (hỗn hợp) & 72,0 & 19,0 & 3,5 & 5,5 \\
+Trấu & 63,5 & 16,2 & 15,8 & 4,5 \\
+Vỏ cà phê & 73,8 & 18,5 & 3,2 & 4,5 \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize $^a$Tính trên cơ sở mẫu nhận được (as-received basis, \%), VM + FC + Tro + MC = 100\%.}\\
+\multicolumn{5}{l}{\footnotesize $^b$Độ ẩm của mẫu phân tích ban đầu (MC, \%).}
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Phân tích nguyên tố của các loại sinh khối (mẫu khô không tro, daf, \%) \cite{Basu2018, Kan2016}}
+\label{tab:ultimate}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Loại sinh khối} & \textbf{C (\%)} & \textbf{H (\%)} & \textbf{O (\%)} & \textbf{N (\%)} & \textbf{S (\%)} \\
+\midrule
+Gỗ (hỗn hợp) & 49,5 & 6,1 & 43,2 & 0,9 & 0,3 \\
+Cành cây (hỗn hợp) & 47,8 & 5,9 & 44,5 & 1,2 & 0,6 \\
+Trấu & 49,0 & 6,1 & 43,9 & 0,9 & 0,1 \\
+Vỏ cà phê & 46,8 & 6,3 & 44,2 & 2,1 & 0,6 \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize Tổng C + H + O + N + S = 100\% theo cơ sở daf.}
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \resizebox{0.9\textwidth}{!}{
+    \begin{tikzpicture}
+        % Định nghĩa màu sắc hiện đại
+        \definecolor{VMcolor}{HTML}{E76F51}  % Terracotta (Chất bốc)
+        \definecolor{FCcolor}{HTML}{2A9D8F}  % Teal (Cacbon cố định)
+        \definecolor{Ashcolor}{HTML}{8D99AE} % Steel Grey (Tro)
+        
+        % Trục tọa độ và lưới nền
+        \draw[->, >=stealth, thick, gray!60] (0,0) -- (0,7.0) node[above, font=\small\bfseries] {Hàm lượng (\%)};
+        \draw[thick, gray!60] (0,0) -- (13.0,0);
+        
+        \foreach \y/\lab in {0/0, 1.2/20, 2.4/40, 3.6/60, 4.8/80, 6.0/100} {
+            \draw[gray!20, dashed, line width=0.5pt] (0,\y) -- (12.8,\y);
+            \node[left, font=\scriptsize, text=gray!80] at (-0.1,\y) {\lab};
+        }
+        
+        % --- NHÓM 1: GỖ (HỖN HỢP) --- (tâm nhóm x=1.75)
+        % VM: 76.0% -> cao 4.56 cm
+        \draw[top color=VMcolor!95!white, bottom color=VMcolor, draw=VMcolor!70!black, line width=0.5pt, rounded corners=1pt] (0.9,0) rectangle (1.4,4.56);
+        \node[above, font=\scriptsize, text=VMcolor!40!black] at (1.15,4.56) {\textbf{76,0}};
+        % FC: 17.5% -> cao 1.05 cm
+        \draw[top color=FCcolor!95!white, bottom color=FCcolor, draw=FCcolor!70!black, line width=0.5pt, rounded corners=1pt] (1.45,0) rectangle (1.95,1.05);
+        \node[above, font=\scriptsize, text=FCcolor!40!black] at (1.70,1.05) {\textbf{17,5}};
+        % Tro: 1.5% -> cao 0.09 cm (quá nhỏ, dùng nhãn bên cạnh)
+        \draw[top color=Ashcolor!95!white, bottom color=Ashcolor, draw=Ashcolor!70!black, line width=0.5pt, rounded corners=1pt] (2.0,0) rectangle (2.5,0.09);
+        \node[right, font=\scriptsize, text=Ashcolor!40!black] at (2.5,0.25) {\textbf{1,5}};
+        \node[below=5pt, font=\small\bfseries, text width=2cm, align=center] at (1.70,0) {Gỗ\\(hỗn hợp)};
+        
+        % --- NHÓM 2: CÀNH CÂY (HỖN HỢP) --- (tâm nhóm x=4.70)
+        % VM: 72.0% -> cao 4.32 cm
+        \draw[top color=VMcolor!95!white, bottom color=VMcolor, draw=VMcolor!70!black, line width=0.5pt, rounded corners=1pt] (3.8,0) rectangle (4.3,4.32);
+        \node[above, font=\scriptsize, text=VMcolor!40!black] at (4.05,4.32) {\textbf{72,0}};
+        % FC: 19.0% -> cao 1.14 cm
+        \draw[top color=FCcolor!95!white, bottom color=FCcolor, draw=FCcolor!70!black, line width=0.5pt, rounded corners=1pt] (4.35,0) rectangle (4.85,1.14);
+        \node[above, font=\scriptsize, text=FCcolor!40!black] at (4.60,1.14) {\textbf{19,0}};
+        % Tro: 3.5% -> cao 0.21 cm (nhỏ, nhãn bên cạnh)
+        \draw[top color=Ashcolor!95!white, bottom color=Ashcolor, draw=Ashcolor!70!black, line width=0.5pt, rounded corners=1pt] (4.9,0) rectangle (5.4,0.21);
+        \node[right, font=\scriptsize, text=Ashcolor!40!black] at (5.4,0.35) {\textbf{3,5}};
+        \node[below=5pt, font=\small\bfseries, text width=2.5cm, align=center] at (4.60,0) {Cành cây\\(hỗn hợp)};
+        
+        % --- NHÓM 3: TRẤU --- (tâm nhóm x=7.60)
+        % VM: 63.5% -> cao 3.81 cm
+        \draw[top color=VMcolor!95!white, bottom color=VMcolor, draw=VMcolor!70!black, line width=0.5pt, rounded corners=1pt] (6.8,0) rectangle (7.3,3.81);
+        \node[above, font=\scriptsize, text=VMcolor!40!black] at (7.05,3.81) {\textbf{63,5}};
+        % FC: 16.2% -> cao 0.97 cm
+        \draw[top color=FCcolor!95!white, bottom color=FCcolor, draw=FCcolor!70!black, line width=0.5pt, rounded corners=1pt] (7.35,0) rectangle (7.85,0.972);
+        \node[above, font=\scriptsize, text=FCcolor!40!black] at (7.60,0.972) {\textbf{16,2}};
+        % Tro: 15.8% -> cao 0.95 cm (đủ lớn để ghi trên cột)
+        \draw[top color=Ashcolor!95!white, bottom color=Ashcolor, draw=Ashcolor!70!black, line width=0.5pt, rounded corners=1pt] (7.9,0) rectangle (8.4,0.948);
+        \node[above, font=\scriptsize, text=Ashcolor!40!black] at (8.15,0.948) {\textbf{15,8}};
+        \node[below=5pt, font=\small\bfseries] at (7.60,0) {Trấu};
+        
+        % --- NHÓM 4: VỎ CÀ PHÊ --- (tâm nhóm x=10.55)
+        % VM: 73.8% -> cao 4.43 cm
+        \draw[top color=VMcolor!95!white, bottom color=VMcolor, draw=VMcolor!70!black, line width=0.5pt, rounded corners=1pt] (9.8,0) rectangle (10.3,4.428);
+        \node[above, font=\scriptsize, text=VMcolor!40!black] at (10.05,4.428) {\textbf{73,8}};
+        % FC: 18.5% -> cao 1.11 cm
+        \draw[top color=FCcolor!95!white, bottom color=FCcolor, draw=FCcolor!70!black, line width=0.5pt, rounded corners=1pt] (10.35,0) rectangle (10.85,1.11);
+        \node[above, font=\scriptsize, text=FCcolor!40!black] at (10.60,1.11) {\textbf{18,5}};
+        % Tro: 3.2% -> cao 0.19 cm (nhỏ, nhãn bên cạnh)
+        \draw[top color=Ashcolor!95!white, bottom color=Ashcolor, draw=Ashcolor!70!black, line width=0.5pt, rounded corners=1pt] (10.9,0) rectangle (11.4,0.192);
+        \node[right, font=\scriptsize, text=Ashcolor!40!black] at (11.4,0.35) {\textbf{3,2}};
+        \node[below=5pt, font=\small\bfseries, text width=2cm, align=center] at (10.60,0) {Vỏ cà phê};
+        
+        % Chú thích (Legend) -- đặt ở góc trên phải, tránh cột VM cao nhất
+        \begin{scope}[shift={(6.5,5.8)}]
+            \draw[fill=gray!10, draw=none, rounded corners=2pt] (0.05,-0.05) rectangle (5.85,1.05);
+            \draw[fill=white, draw=gray!30, rounded corners=2pt, line width=0.5pt] (0,0) rectangle (5.8,1.1);
+            \draw[top color=VMcolor!95!white, bottom color=VMcolor, draw=VMcolor!70!black, line width=0.5pt, rounded corners=1pt] (0.2,0.8) rectangle (0.6,0.95);
+            \node[right, font=\scriptsize\bfseries] at (0.7,0.875) {Chất bốc (VM)};
+            \draw[top color=FCcolor!95!white, bottom color=FCcolor, draw=FCcolor!70!black, line width=0.5pt, rounded corners=1pt] (0.2,0.5) rectangle (0.6,0.65);
+            \node[right, font=\scriptsize\bfseries] at (0.7,0.575) {Cacbon cố định (FC)};
+            \draw[top color=Ashcolor!95!white, bottom color=Ashcolor, draw=Ashcolor!70!black, line width=0.5pt, rounded corners=1pt] (0.2,0.2) rectangle (0.6,0.35);
+            \node[right, font=\scriptsize\bfseries] at (0.7,0.275) {Tro (Ash)};
+        \end{scope}
+    \end{tikzpicture}
+    }
+    \caption{So sánh thành phần chất bốc, cacbon cố định và tro của các loại sinh khối nghiên cứu}
+    \label{fig:so_sanh_thanh_phan_cong_nghiep}
+\end{figure}
+
+Để trực quan hóa sự khác biệt giữa các nguồn nguyên liệu, Hình~\ref{fig:so_sanh_thanh_phan_cong_nghiep} thể hiện sự so sánh các thành phần phân tích thành phần công nghệ chính (chất bốc, cacbon cố định và tro) từ số liệu chi tiết ở Bảng~\ref{tab:proximate}. Từ các dữ liệu trong Bảng~\ref{tab:proximate} và Bảng~\ref{tab:ultimate}, có thể nhận thấy một số đặc điểm nổi bật. Gỗ hỗn hợp có hàm lượng chất bốc cao nhất (76,0\%) và hàm lượng tro thấp nhất (1,5\%), cho thấy đây là loại nhiên liệu sạch và có khả năng chuyển hóa nhiệt hóa tốt. Trấu có hàm lượng tro rất cao (15,8\%) do chứa nhiều silic dioxit (\ce{SiO2}) trong lớp vỏ cứng, điều này ảnh hưởng đến hiệu suất chuyển hóa năng lượng nhưng lại tạo ra biochar có giá trị ứng dụng đặc biệt trong cải tạo đất. Vỏ cà phê nổi bật với hàm lượng nitơ cao hơn hẳn (2,1\%), phản ánh hàm lượng protein trong nguyên liệu và cần được lưu ý khi đánh giá phát thải \ce{NO_x} trong quá trình nhiệt phân.
+
+\subsection{Nhiệt trị và các đặc tính vật lý}
+
+Nhiệt trị là thông số quan trọng nhất để đánh giá tiềm năng năng lượng của sinh khối. Nhiệt trị cao (Higher Heating Value -- HHV) bao gồm cả nhiệt ngưng tụ của hơi nước trong sản phẩm cháy, trong khi nhiệt trị thấp (Lower Heating Value -- LHV) không tính đến phần nhiệt này. Nhiệt trị của sinh khối có thể được xác định thông qua các phép đo thực nghiệm bằng bom nhiệt lượng, hoặc được ước tính gián tiếp bằng các công thức thực nghiệm dựa trên kết quả phân tích nguyên tố. Công thức Channiwala--Parikh \cite{Channiwala2002} ước tính giá trị HHV (MJ/kg) dựa trên thành phần nguyên tố theo mẫu khô (dry basis):
+\begin{equation}
+\text{HHV} = 0{,}3491 \cdot C_d + 1{,}1783 \cdot H_d + 0{,}1005 \cdot S_d - 0{,}1034 \cdot O_d - 0{,}0151 \cdot N_d - 0{,}0211 \cdot \text{Ash}_d
+\label{eq:hhv}
+\end{equation}
+trong đó $C_d$, $H_d$, $S_d$, $O_d$, $N_d$ và $\text{Ash}_d$ là phần trăm khối lượng trên cơ sở mẫu khô (dry basis). Do số liệu phân tích nguyên tố ở Bảng~\ref{tab:ultimate} trình bày theo cơ sở daf, cần chuyển đổi trước khi áp dụng công thức: $X_d = X_{daf} \times (1 - \text{Ash}_d/100)$. Các giá trị HHV và LHV trong Bảng~\ref{tab:nhietri} được tổng hợp từ dữ liệu thực nghiệm bom nhiệt lượng (cơ sở dữ liệu Phyllis2 và các nghiên cứu đã trích dẫn), đảm bảo độ chính xác cao hơn so với ước tính từ công thức.
+
+Bảng~\ref{tab:nhietri} tổng hợp nhiệt trị và các đặc tính vật lý quan trọng khác của bốn loại sinh khối nghiên cứu.
+
+\begin{table}[htbp]
+\centering
+\caption{Nhiệt trị và đặc tính vật lý của các loại sinh khối}
+\label{tab:nhietri}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Thông số} & \textbf{Gỗ} & \textbf{Cành cây} & \textbf{Trấu} & \textbf{Vỏ cà phê} \\
+\midrule
+HHV (MJ/kg, mẫu khô) & 18,8 & 17,9 & 15,4 & 17,2 \\
+LHV (MJ/kg, mẫu khô) & 17,5 & 16,6 & 14,1 & 15,9 \\
+Tỷ trọng đổ đống (kg/m$^3$) & 250--350 & 200--300 & 100--130 & 280--350 \\
+Kích thước hạt điển hình (mm) & 5--50 & 5--40 & 4--8 & 2--6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Gỗ hỗn hợp có nhiệt trị cao nhất (HHV = 18,8 MJ/kg) nhờ hàm lượng cacbon cao và hàm lượng tro thấp. Trấu có nhiệt trị thấp nhất (15,4 MJ/kg) do hàm lượng tro cao chiếm đáng kể khối lượng nhiên liệu. Tuy nhiên, trấu lại có ưu điểm về tính sẵn có, chi phí thấp và kích thước hạt đồng đều, thuận lợi cho việc cấp liệu tự động. Vỏ cà phê có nhiệt trị trung bình khá (17,2 MJ/kg) và tỷ trọng đổ đống tương đối cao, giúp giảm chi phí vận chuyển và lưu kho.
+
+\subsection{Lựa chọn nhiên liệu cho tính toán thiết kế}
+
+Dựa trên các phân tích đặc tính nhiên liệu nêu trên, kết hợp với việc đánh giá tính sẵn có và tiềm năng ứng dụng thực tế tại Việt Nam, bài tập lớn này lựa chọn \textbf{trấu} làm nguyên liệu chính cho các tính toán thiết kế hệ thống nhiệt phân chậm liên tục. Các lý do chính cho sự lựa chọn này bao gồm:
+\begin{itemize}
+    \item Thứ nhất, trấu là loại phụ phẩm nông nghiệp có sản lượng lớn, tập trung và ổn định quanh năm tại Việt Nam, đặc biệt là ở Đồng bằng sông Cửu Long.
+    \item Thứ hai, kích thước hạt tự nhiên của trấu khá đồng đều (4--8 mm), rất thuận lợi cho việc vận chuyển và cấp liệu liên tục vào buồng phản ứng thông qua vít tải.
+    \item Thứ ba, sản phẩm than sinh học (biochar) từ trấu có hàm lượng silic cao, mang lại giá trị ứng dụng đặc biệt lớn trong việc cải tạo đất nông nghiệp và tăng khả năng giữ nước cho đất.
+    \item Thứ tư, độ ẩm ban đầu của trấu tương đối thấp (khoảng 8--12\% sau khi xay xát), giúp tiết kiệm đáng kể năng lượng tiêu hao cho công đoạn sấy sơ bộ nguyên liệu.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Phân tích thành phần hóa học của trấu thiết kế}
+\label{tab:thongso_trau_nguyento}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Nguyên tố} & \textbf{Giá trị (cơ sở daf)} & \textbf{Đơn vị} \\
+\midrule
+Cacbon (C) & 49,0 & \% \\
+Hydro (H) & 6,1 & \% \\
+Oxy (O) & 43,9 & \% \\
+Nitơ (N) & 0,9 & \% \\
+Lưu huỳnh (S) & 0,1 & \% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Phân tích thành phần công nghệ của trấu thiết kế}
+\label{tab:thongso_trau_congnghe}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Thành phần} & \textbf{Giá trị} & \textbf{Đơn vị} \\
+\midrule
+Độ ẩm ban đầu (nhận được, $W^{ar}$) & 10,0 & \% \\
+Chất bốc (mẫu khô, $VM^d$)$^*$ & 63,5 & \% \\
+Cacbon cố định (mẫu khô, $FC^d$)$^*$ & 16,2 & \% \\
+Tro (mẫu khô, $Ash^d$)$^*$ & 15,8 & \% \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize $^*$Quy ước lấy trực tiếp từ mẫu phân tích ban đầu (với ẩm 4,5\%) làm cơ sở khô cho tính toán thiết kế.}\\
+\multicolumn{3}{l}{\footnotesize \ \ Tổng thực tế ba thành phần khô đạt 95,5\% (phần còn lại đại diện cho các sai số thực nghiệm nhỏ).}
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Đặc tính vật lý và nhiệt trị của trấu cho tính toán thiết kế}
+\label{tab:thongso_trau_ly}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Thông số} & \textbf{Giá trị} & \textbf{Đơn vị} \\
+\midrule
+Nhiệt trị cao (mẫu khô, HHV$^d$) & 15,4 & MJ/kg \\
+Nhiệt trị thấp (mẫu khô, LHV$^d$) & 14,1 & MJ/kg \\
+Tỷ trọng đổ đống ($\rho_{bulk}$) & 115 & kg/m$^3$ \\
+Kích thước hạt trung bình & 6 & mm \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Các quá trình biến đổi nhiệt hóa sinh khối}
+
+Biến đổi nhiệt hóa (thermochemical conversion) là nhóm các phương pháp sử dụng nhiệt để phân hủy và chuyển đổi sinh khối thành các sản phẩm có giá trị năng lượng hoặc hóa học cao hơn. Các quá trình biến đổi nhiệt hóa chính bao gồm đốt cháy (combustion), khí hóa (gasification), nhiệt phân (pyrolysis) và cacbon hóa thủy nhiệt (hydrothermal carbonization). Mỗi quá trình có các điều kiện vận hành, cơ chế phản ứng và sản phẩm đặc trưng khác nhau \cite{Basu2018}.
+
+Đốt cháy là quá trình oxy hóa hoàn toàn sinh khối trong môi trường dư oxy, diễn ra ở nhiệt độ cao (800--1200°C), tạo ra nhiệt năng, \ce{CO2} và \ce{H2O}. Đây là phương pháp đơn giản và phổ biến nhất để thu hồi năng lượng từ sinh khối, được ứng dụng rộng rãi trong các nhà máy nhiệt điện sinh khối và lò hơi công nghiệp. Tuy nhiên, đốt cháy trực tiếp có hiệu suất chuyển hóa năng lượng tổng thể không cao (thường 20--35\% đối với phát điện) và không tạo ra các sản phẩm hóa học có giá trị gia tăng.
+
+Khí hóa là quá trình chuyển đổi sinh khối thành khí tổng hợp (syngas) gồm chủ yếu \ce{CO}, \ce{H2}, \ce{CH4} và \ce{CO2} bằng cách cung cấp một lượng tác nhân oxy hóa (không khí, hơi nước hoặc oxy tinh khiết) ít hơn lượng cần thiết cho đốt cháy hoàn toàn. Quá trình khí hóa diễn ra ở nhiệt độ 700--1200°C và tạo ra khí tổng hợp có nhiệt trị từ 4--18 MJ/Nm$^3$ tùy thuộc vào tác nhân khí hóa. Syngas có thể được sử dụng trực tiếp trong động cơ đốt trong, turbine khí hoặc làm nguyên liệu tổng hợp hóa học (Fischer--Tropsch).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/pyrolysis-process.png}
+    \caption{Sơ đồ các quá trình biến đổi nhiệt hóa sinh khối}
+    \label{fig:so_do_bien_doi_nhiet_hoa}
+\end{figure}
+
+Nhiệt phân là quá trình phân hủy nhiệt sinh khối trong môi trường không có oxy hoặc thiếu oxy đáng kể, tạo ra đồng thời ba dạng sản phẩm: than sinh học (biochar -- pha rắn), dầu sinh học (bio-oil -- pha lỏng) và khí không ngưng tụ (syngas -- pha khí). Nhiệt phân diễn ra ở dải nhiệt độ rộng từ 300 đến 700°C, và phân bố sản phẩm phụ thuộc mạnh vào các thông số vận hành, đặc biệt là nhiệt độ và tốc độ gia nhiệt. Tùy thuộc vào điều kiện vận hành (nhiệt độ, tốc độ gia nhiệt và thời gian lưu), quá trình nhiệt phân sinh khối được phân loại thành ba phương pháp chính như sau \cite{Mohan2006}:
+\begin{itemize}
+    \item \textbf{Nhiệt phân chậm (slow pyrolysis):} Sử dụng tốc độ gia nhiệt thấp (0,1--10°C/phút), nhiệt độ cuối cùng ở mức trung bình (350--550°C) và thời gian lưu của pha rắn kéo dài (từ hàng phút đến hàng giờ). Mục tiêu chính của phương pháp này là tối đa hóa sản lượng biochar (thường đạt khoảng 25--40\% khối lượng khô). Thời gian lưu dài tạo điều kiện thuận lợi cho các phản ứng thứ cấp (secondary reactions) như tái trùng hợp và cacbon hóa xảy ra triệt để, giúp tăng cường hiệu suất tạo than.
+    \item \textbf{Nhiệt phân nhanh (fast pyrolysis):} Sử dụng tốc độ gia nhiệt rất cao (10--200°C/giây), nhiệt độ phản ứng trung bình (425--550°C) và thời gian lưu hơi cực ngắn (dưới 2 giây). Mục tiêu chính là tối đa hóa sản lượng bio-oil (có thể đạt 60--75\% khối lượng nguyên liệu). Công nghệ này đòi hỏi phải làm lạnh nhanh (quench) dòng hơi nhiệt phân ngay sau khi thoát khỏi vùng phản ứng để ngăn các phản ứng phụ xảy ra.
+    \item \textbf{Nhiệt phân chớp nhoáng (flash pyrolysis):} Là một dạng đặc biệt của nhiệt phân nhanh với tốc độ gia nhiệt cực lớn (trên 1000°C/giây) và thời gian lưu hơi vô cùng ngắn (dưới 0,5 giây). Mặc dù có hiệu suất tạo lỏng rất cao, phương pháp này ít được áp dụng trong quy mô công nghiệp do đòi hỏi kỹ thuật phức tạp và chi phí vận hành lớn.
+\end{itemize}
+
+Bảng~\ref{tab:sosanh_nhietphan} trình bày so sánh các thông số vận hành và sản phẩm chính của ba loại nhiệt phân.
+
+\begin{table}[H]
+\centering
+\caption{So sánh các loại nhiệt phân sinh khối}
+\label{tab:sosanh_nhietphan}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Thông số} & \textbf{Nhiệt phân chậm} & \textbf{Nhiệt phân nhanh} & \textbf{Flash} \\
+\midrule
+Nhiệt độ (°C) & 350--550 & 425--550 & 450--600 \\
+Tốc độ gia nhiệt & 0,1--10°C/min & 10--200°C/s & $>$1000°C/s \\
+Thời gian lưu & min--giờ & $<$ 2 s & $<$ 0,5 s \\
+Biochar (\%) & 25--40 & 12--20 & 5--15 \\
+Bio-oil (\%) & 20--35 & 60--75 & 60--80 \\
+Syngas (\%) & 25--40 & 10--20 & 10--20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Cơ sở lý thuyết nhiệt phân chậm}
+
+\subsection{Cơ chế phản ứng nhiệt phân}
+
+Quá trình nhiệt phân sinh khối lignocellulose là tập hợp của hàng trăm phản ứng hóa học phức tạp diễn ra đồng thời và nối tiếp nhau. Để đơn giản hóa việc mô tả, các nhà nghiên cứu thường phân chia quá trình theo sự phân hủy của ba thành phần chính: cellulose, hemicellulose và lignin, vì mỗi thành phần có cấu trúc phân tử và khoảng nhiệt độ phân hủy đặc trưng riêng \cite{Wang2017}.
+
+Hemicellulose là thành phần kém bền nhiệt nhất, bắt đầu phân hủy ở khoảng 200--260°C và phân hủy chủ yếu trong khoảng 260--350°C. Phân tử hemicellulose có cấu trúc phân nhánh, mạch ngắn và chứa nhiều nhóm chức, do đó dễ bị phân cắt bởi nhiệt. Sản phẩm phân hủy hemicellulose chủ yếu là các khí không ngưng tụ (\ce{CO2}, \ce{CO}) và các hợp chất hữu cơ nhẹ như axit axetic, furfural và các đường đơn. Trong điều kiện nhiệt phân chậm, hemicellulose đóng góp đáng kể vào phần khí và dầu sinh học, đồng thời tạo ra một lượng nhỏ than.
+
+Cellulose phân hủy trong khoảng nhiệt độ 300--400°C, với tốc độ phân hủy cực đại thường ở khoảng 340--370°C. Cơ chế phân hủy cellulose đã được nghiên cứu kỹ lưỡng và có thể mô tả theo mô hình Broido--Shafizadeh, trong đó cellulose trước tiên trải qua quá trình khử polyme (depolymerization) để tạo thành levoglucosan (1,6-anhydro-$\beta$-D-glucopyranose) -- sản phẩm trung gian chủ đạo. Trong điều kiện nhiệt phân chậm, levoglucosan và các sản phẩm bay hơi khác có thời gian lưu đủ dài để trải qua thêm các phản ứng thứ cấp như cracking, tái polyme hóa và ngưng tụ, dẫn đến hiệu suất thu biochar cao hơn so với nhiệt phân nhanh \cite{Dhyani2018}.
+
+Lignin là thành phần bền nhiệt nhất, phân hủy trong phạm vi nhiệt độ rất rộng từ 200 đến 600°C và tiếp tục chuyển hóa chậm ở nhiệt độ cao hơn. Cấu trúc mạng lưới không gian ba chiều của lignin, được tạo bởi các đơn vị phenylpropane liên kết với nhau qua các liên kết ête và liên kết cacbon--cacbon, làm cho quá trình phân hủy diễn ra dần dần. Lignin là thành phần đóng góp lớn nhất vào sản lượng biochar (chiếm tới 40--50\% lượng biochar tổng), đồng thời tạo ra các hợp chất phenolic trong bio-oil \cite{Wang2017}.
+
+Tổng thể, quá trình nhiệt phân chậm có thể chia thành bốn giai đoạn nhiệt độ: giai đoạn sấy và thoát ẩm (20--150°C), giai đoạn tiền nhiệt phân với sự phân hủy nhẹ hemicellulose (150--300°C), giai đoạn nhiệt phân chính với sự phân hủy mạnh của cellulose và hemicellulose (300--500°C), và giai đoạn cacbon hóa tiếp tục với sự phân hủy chậm của lignin (trên 500°C).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/thermal-degradation.png}
+    \caption{Cơ chế phân hủy nhiệt của các thành phần chính trong sinh khối theo nhiệt độ}
+    \label{fig:co_che_phan_huy}
+\end{figure}
+
+\subsection{Các yếu tố ảnh hưởng đến hiệu quả nhiệt phân chậm}
+
+Hiệu quả của quá trình nhiệt phân chậm, thể hiện qua sản lượng và chất lượng sản phẩm, chịu ảnh hưởng của nhiều yếu tố vận hành và đặc tính nguyên liệu. Việc hiểu rõ ảnh hưởng của từng yếu tố là cơ sở quan trọng để lựa chọn các thông số thiết kế và vận hành tối ưu cho hệ thống \cite{Tripathi2016}.
+
+Các yếu tố chính ảnh hưởng đến hiệu quả của quá trình nhiệt phân chậm bao gồm:
+\begin{itemize}
+    \item \textbf{Nhiệt độ nhiệt phân:} Là thông số vận hành quan trọng nhất quyết định đến sự phân bố tỷ lệ sản phẩm đầu ra. Khi nhiệt độ tăng từ 300°C lên 700°C, sản lượng biochar giảm mạnh trong khi sản lượng khí tăng lên (cụ thể ở nhiệt độ 350--400°C, sản lượng biochar từ trấu đạt 42--48\% khối lượng khô, nhưng giảm xuống 33--38\% ở 450--500°C và chỉ còn 28--32\% ở 550--600°C). Nguyên nhân là nhiệt độ cao thúc đẩy các phản ứng phân hủy thứ cấp (secondary cracking) của hơi nhiệt phân và sự phân hủy tiếp tục của các thành phần bền nhiệt trong biochar. Để tối đa hóa sản lượng biochar chất lượng cao, nhiệt độ tối ưu thường được lựa chọn trong khoảng 450--550°C \cite{Tripathi2016}.
+    \item \textbf{Tốc độ gia nhiệt:} Tốc độ gia nhiệt thấp đặc trưng của nhiệt phân chậm giúp thúc đẩy quá trình cacbon hóa và tái trùng hợp. Nguyên nhân là hơi nhiệt phân có đủ thời gian tiếp xúc và phản ứng với lớp than sinh học đang hình thành trên bề mặt vật liệu. Ngược lại, tốc độ gia nhiệt cao thúc đẩy phản ứng phân mảnh mạch polymer, tạo ra nhiều pha lỏng.
+    \item \textbf{Thời gian lưu của pha rắn và pha hơi:} Trong nhiệt phân chậm, thời gian lưu của pha rắn dài (thường từ 30--120 phút) giúp quá trình phân hủy nhiệt diễn ra hoàn toàn. Đồng thời, thời gian lưu của pha hơi đủ lâu sẽ kích thích các phản ứng cracking thứ cấp, làm tăng sản lượng khí và cacbon cố định trong than, mặc dù làm giảm sản lượng bio-oil.
+    \item \textbf{Kích thước hạt nguyên liệu:} Ảnh hưởng trực tiếp đến tốc độ truyền nhiệt từ bề mặt vào tâm hạt. Kích thước hạt trấu tự nhiên (4--8 mm) là dải kích thước hợp lý, đảm bảo sự đồng đều về nhiệt độ bên trong hạt mà không đòi hỏi chi phí nghiền nhỏ nguyên liệu quá lớn.
+    \item \textbf{Áp suất trong buồng phản ứng:} Hoạt động ở áp suất khí quyển hoặc áp suất dương nhẹ (1--1,5 atm) giúp hơi nhiệt phân thoát ra ổn định, giảm các phản ứng cracking quá mức và đơn giản hóa việc làm kín lò phản ứng.
+\end{itemize}
+
+Dựa trên phân tích các yếu tố ảnh hưởng nêu trên, bài tập lớn này lựa chọn các thông số vận hành cho hệ thống nhiệt phân chậm trấu như sau: nhiệt độ nhiệt phân 500°C, tốc độ gia nhiệt khoảng 5--10°C/phút, thời gian lưu pha rắn khoảng 45--60 phút, và kích thước hạt trấu 4--8 mm (kích thước tự nhiên).
+
+\section{Đặc tính và phân bố sản phẩm nhiệt phân chậm}
+
+\subsection{Than sinh học (Biochar)}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/Physical-characteristics-of-rice-husk-biochar-from-multipoint-BET-method-and-scanning.png}
+    \caption{Cấu trúc hiển vi điện tử quét (SEM) của than sinh học từ trấu}
+    \label{fig:sem_biochar_trau}
+\end{figure}
+
+Biochar là sản phẩm rắn chính của quá trình nhiệt phân chậm, có cấu trúc giàu cacbon và độ xốp cao. Trong điều kiện nhiệt phân chậm trấu ở 500°C, sản lượng biochar thường đạt khoảng 33--38\% khối lượng nguyên liệu khô. Biochar từ trấu có một số đặc tính nổi bật: hàm lượng cacbon cố định 40--55\%, hàm lượng tro cao (30--45\% do chứa nhiều \ce{SiO2}), diện tích bề mặt riêng 100--300 m$^2$/g, pH kiềm (8--10) và khả năng giữ nước, giữ dinh dưỡng tốt. Biochar có nhiều ứng dụng quan trọng: cải tạo đất nông nghiệp, lưu trữ cacbon dài hạn (carbon sequestration), xử lý môi trường (hấp phụ kim loại nặng, chất ô nhiễm hữu cơ), và làm nhiên liệu rắn thay thế than \cite{Vo2021}.
+
+Bảng~\ref{tab:biochar} trình bày các đặc tính của biochar từ trấu ở nhiệt độ nhiệt phân 500°C.
+
+\begin{table}[htbp]
+\centering
+\caption{Đặc tính biochar từ trấu (nhiệt phân chậm ở 500°C)}
+\label{tab:biochar}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Thông số} & \textbf{Giá trị} & \textbf{Đơn vị} \\
+\midrule
+Sản lượng & 35 & \% khối lượng khô \\
+Cacbon cố định & 48 & \% \\
+Chất bốc còn lại & 12 & \% \\
+Tro & 38 & \% \\
+HHV & 14,5 & MJ/kg \\
+Diện tích bề mặt BET & 180 & m$^2$/g \\
+pH & 9,2 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Dầu sinh học (Bio-oil)}
+
+Bio-oil (hay dầu nhiệt phân) là hỗn hợp lỏng phức tạp thu được bằng cách ngưng tụ các hơi nhiệt phân. Trong nhiệt phân chậm trấu, sản lượng bio-oil thường thấp hơn so với nhiệt phân nhanh, đạt khoảng 25--30\% khối lượng nguyên liệu khô. Bio-oil từ nhiệt phân chậm có một số đặc điểm: hàm lượng nước cao (15--30\%), nhiệt trị thấp hơn dầu khoáng (HHV khoảng 16--19 MJ/kg), tính axit mạnh (pH 2--3) do chứa nhiều axit hữu cơ (axit axetic, axit formic), và chứa hàng trăm hợp chất hữu cơ bao gồm phenol, aldehyde, ketone, furan và các hợp chất đường. Bio-oil có thể được sử dụng làm nhiên liệu đốt trong lò hơi, nâng cấp thành nhiên liệu vận tải, hoặc tách chiết các hóa chất có giá trị \cite{Mohan2006}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Hinhve/pure-distilled-plastic-oil.jpg}
+    \caption{Sản phẩm dầu sinh học từ quá trình nhiệt phân chậm trấu}
+    \label{fig:bio_oil_liquid}
+\end{figure}
+
+\subsection{Khí không ngưng tụ (Syngas)}
+
+Pha khí từ nhiệt phân chậm chiếm khoảng 30--35\% khối lượng nguyên liệu khô và chủ yếu gồm \ce{CO2} (40--60\% thể tích), \ce{CO} (20--35\%), \ce{CH4} (5--15\%), \ce{H2} (2--8\%) và một lượng nhỏ các hydrocacbon nhẹ (\ce{C2H4}, \ce{C2H6}). Nhiệt trị của syngas từ nhiệt phân chậm thường đạt 8--14 MJ/Nm$^3$, đủ để sử dụng làm nhiên liệu cấp nhiệt cho chính quá trình nhiệt phân (đốt tuần hoàn), giúp hệ thống tự cung cấp năng lượng một phần hoặc toàn phần \cite{Wang2017}.
+
+Bảng~\ref{tab:sanpham_phanbo} tổng hợp tỷ lệ phân bố sản phẩm dự kiến cho quá trình nhiệt phân chậm trấu ở 500°C.
+
+\begin{table}[H]
+\centering
+\caption{Tỷ lệ phân bố sản phẩm nhiệt phân chậm trấu ở 500°C}
+\label{tab:sanpham_phanbo}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Sản phẩm} & \textbf{Tỷ lệ (\%kl)} & \textbf{HHV (MJ/kg)} & \textbf{Ứng dụng chính} \\
+\midrule
+Biochar & 35 & 14,5 & Cải tạo đất, nhiên liệu \\
+Bio-oil & 30 & 17,0 & Nhiên liệu, hóa chất \\
+Syngas & 35 & 10,5* & Đốt tuần hoàn \\
+\bottomrule
+\multicolumn{4}{l}{\footnotesize *Nhiệt trị syngas tính theo MJ/Nm$^3$}
+\end{tabular}
+\end{table}
+
+\section{Các loại lò nhiệt phân sinh khối}
+
+Thiết bị phản ứng (reactor) là bộ phận quan trọng nhất trong hệ thống nhiệt phân, quyết định hiệu suất chuyển hóa, chất lượng sản phẩm và khả năng vận hành liên tục. Có nhiều loại lò phản ứng đã được nghiên cứu và ứng dụng cho nhiệt phân sinh khối, mỗi loại có đặc tính kỹ thuật và phạm vi ứng dụng riêng \cite{Basu2018}.
+
+
+\textit{Lò tầng sôi (Fluidized Bed Reactor)} sử dụng dòng khí trơ (thường là nitơ) thổi qua lớp vật liệu nền (thường là cát thạch anh) với tốc độ đủ lớn để tạo trạng thái sôi (fluidization). Nguyên liệu sinh khối được cấp vào lớp sôi và được gia nhiệt nhanh nhờ tiếp xúc trực tiếp với các hạt cát nóng. Ưu điểm chính của lò tầng sôi là khả năng truyền nhiệt rất tốt, nhiệt độ đồng đều trong toàn bộ vùng phản ứng, và dễ dàng kiểm soát nhiệt độ. Tuy nhiên, lò tầng sôi phù hợp hơn cho nhiệt phân nhanh và yêu cầu khí mang có lưu lượng lớn, dẫn đến hệ thống ngưng tụ và xử lý khí phức tạp.
+
+\textit{Lò cố định (Fixed Bed Reactor)} là loại thiết bị đơn giản nhất, trong đó nguyên liệu được nạp theo mẻ hoặc liên tục vào buồng phản ứng và được gia nhiệt từ bên ngoài (gián tiếp) hoặc bên trong. Ưu điểm là cấu tạo đơn giản, chi phí đầu tư thấp, dễ chế tạo và vận hành. Nhược điểm là khó kiểm soát nhiệt độ đồng đều, năng suất hạn chế, và khó vận hành liên tục ở quy mô lớn.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/Fixed-Bed-Reactor.png}
+    \caption{Lò phản ứng lớp cố định (Fixed Bed Reactor)}
+    \label{fig:fixed_bed_reactor}
+\end{figure}
+
+\textit{Lò thùng quay (Rotary Kiln/Drum Reactor)} là thiết bị hình trụ nằm ngang hoặc nghiêng nhẹ, quay quanh trục dọc với tốc độ chậm (1--5 vòng/phút). Nguyên liệu được cấp ở một đầu và di chuyển dần đến đầu kia nhờ sự quay kết hợp với độ nghiêng. Nhiệt có thể cung cấp gián tiếp qua thành thùng (gia nhiệt bên ngoài bằng khí nóng hoặc đốt cháy nhiên liệu) hoặc trực tiếp bằng dòng khí nóng đối lưu bên trong. Lò thùng quay có nhiều ưu điểm nổi bật cho nhiệt phân chậm: khả năng xử lý nguyên liệu có kích thước và hình dạng đa dạng, trộn đều nguyên liệu nhờ chuyển động quay, thời gian lưu dễ điều chỉnh (bằng tốc độ quay và góc nghiêng), khả năng vận hành liên tục với năng suất lớn, và đã được ứng dụng rộng rãi trong công nghiệp xi măng, luyện kim nên có nền tảng công nghệ chế tạo vững chắc \cite{Li2004}.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/Rotary-Drum-Components-Diagram.jpg}
+    \caption{Lò phản ứng thùng quay}
+    \label{fig:rotary_drum_components}
+\end{figure}
+
+\textit{Lò vít tải (Auger/Screw Reactor)} sử dụng trục vít xoắn (screw conveyor) để vận chuyển nguyên liệu qua vùng phản ứng được gia nhiệt từ bên ngoài. Nguyên liệu được nạp liên tục ở đầu vào, di chuyển dọc theo ống phản ứng nhờ sự quay của vít tải, và sản phẩm rắn (biochar) được tháo ra ở đầu kia. Lò vít tải có nhiều ưu điểm: thiết kế compact, dễ kiểm soát thời gian lưu (bằng tốc độ quay vít), không yêu cầu khí mang, vận hành liên tục, và chi phí đầu tư vừa phải. Đặc biệt, hệ thống vít tải hai cấp (two-stage auger) cho phép tách riêng giai đoạn tiền xử lý (sấy, tiền nhiệt phân ở cấp 1) và giai đoạn nhiệt phân chính (cấp 2), giúp tối ưu điều kiện vận hành cho từng giai đoạn \cite{Campuzano2019}.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{Hinhve/Auger-Screw-Reactor.png}
+    \caption{Lò phản ứng vít tải (Auger Screw Reactor)}
+    \label{fig:auger_screw_reactor}
+\end{figure}
+
+Bảng~\ref{tab:sosanh_lo} trình bày so sánh các đặc tính chính của bốn loại lò nhiệt phân.
+
+\begin{table}[H]
+\centering
+\caption{So sánh các loại lò nhiệt phân sinh khối}
+\label{tab:sosanh_lo}
+\renewcommand{\arraystretch}{1.4}
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Tiêu chí} & \textbf{Tầng sôi} & \textbf{Cố định} & \textbf{Thùng quay} & \textbf{Vít tải} \\
+\midrule
+Phù hợp NP chậm & Trung bình & Tốt & Rất tốt & Rất tốt \\
+Năng suất & Lớn & Nhỏ--TB & Lớn & TB--Lớn \\
+Kiểm soát T° & Rất tốt & Kém & Tốt & Tốt \\
+Truyền nhiệt & Rất tốt & Kém & Tốt & Khá \\
+Liên tục & Có & Khó & Có & Có \\
+Nguyên liệu đa dạng & TB & Tốt & Rất tốt & Khá \\
+Chi phí & Cao & Thấp & TB--Cao & TB \\
+Khí mang & Cần & Không & Tùy chọn & Không \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Từ phân tích so sánh trên, có thể nhận thấy sự kết hợp giữa thùng quay và vít tải hai cấp là giải pháp kỹ thuật hợp lý cho hệ thống nhiệt phân chậm liên tục quy mô trung bình và lớn. Thùng quay đảm nhận vai trò buồng phản ứng chính với khả năng trộn đều nguyên liệu, truyền nhiệt tốt và xử lý nguyên liệu đa dạng, trong khi vít tải hai cấp đảm nhận vai trò cấp liệu, tiền xử lý và tháo sản phẩm liên tục. Chi tiết về thiết kế sơ đồ công nghệ và cấu trúc buồng phản ứng sẽ được trình bày trong Chương~\ref{chuong2}.
+
+\end{document}

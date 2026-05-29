@@ -1,0 +1,266 @@
+% !TeX root = ../main.tex
+
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Sơ đồ công nghệ tổng thể hệ thống nhiệt phân chậm liên tục}
+
+Hệ thống nhiệt phân chậm sinh khối liên tục là tổ hợp các thiết bị và phân hệ được kết nối với nhau theo một trình tự logic nhằm thực hiện toàn bộ quy trình từ tiếp nhận nguyên liệu thô đến thu hồi và xử lý sản phẩm cuối cùng. Một hệ thống hoàn chỉnh bao gồm các phân hệ chính sau: hệ thống tiếp nhận và chuẩn bị nguyên liệu, hệ thống cấp liệu, buồng phản ứng nhiệt phân, hệ thống ngưng tụ thu hồi bio-oil, hệ thống thu hồi và làm mát biochar, hệ thống xử lý và tuần hoàn syngas, và hệ thống cấp nhiệt \cite{Basu2018}. Mỗi phân hệ đảm nhận một chức năng cụ thể và được thiết kế để hoạt động phối hợp nhịp nhàng trong chế độ vận hành liên tục.
+
+\subsection{Hệ thống tiếp nhận và chuẩn bị nguyên liệu}
+
+Hệ thống tiếp nhận và chuẩn bị nguyên liệu có nhiệm vụ đưa sinh khối từ trạng thái thô ban đầu về trạng thái đáp ứng yêu cầu cấp liệu cho buồng phản ứng. Đối với trấu, do kích thước hạt tự nhiên đã khá đồng đều (4--8 mm), quá trình chuẩn bị chủ yếu bao gồm ba công đoạn: sàng phân loại để loại bỏ tạp chất và các hạt quá lớn hoặc quá nhỏ, sấy sơ bộ để giảm độ ẩm xuống dưới 10\%, và lưu kho trung gian trong bunker trước khi cấp vào hệ thống.
+
+Công đoạn sấy sơ bộ đặc biệt quan trọng đối với hiệu quả của toàn hệ thống. Nguyên liệu có độ ẩm cao đòi hỏi năng lượng lớn để bay hơi nước trong giai đoạn đầu của quá trình nhiệt phân, làm giảm hiệu suất năng lượng tổng thể và ảnh hưởng đến chất lượng sản phẩm (bio-oil có hàm lượng nước cao hơn). Thiết bị sấy thường sử dụng là thùng sấy quay (rotary dryer) hoặc băng tải sấy (belt dryer), tận dụng nhiệt thải từ khí nóng sau buồng đốt hoặc từ khí thải của hệ thống. Nhiệt độ sấy thường được duy trì ở 80--120°C để tránh phân hủy nhiệt sớm các thành phần hữu cơ trong sinh khối.
+
+\subsection{Hệ thống cấp liệu}
+
+Hệ thống cấp liệu có chức năng vận chuyển nguyên liệu đã chuẩn bị từ bunker lưu kho vào buồng phản ứng với lưu lượng ổn định và có khả năng điều chỉnh. Yêu cầu quan trọng nhất đối với hệ thống cấp liệu trong nhiệt phân là khả năng ngăn chặn sự xâm nhập của không khí vào buồng phản ứng (tính kín khí), bởi sự có mặt của oxy sẽ gây ra phản ứng đốt cháy không mong muốn, làm giảm sản lượng và chất lượng sản phẩm, thậm chí gây nguy hiểm.
+
+Các loại thiết bị cấp liệu thường được sử dụng bao gồm: vít tải kín (sealed screw conveyor), van quay kín khí (rotary airlock valve), và pittông đẩy (ram feeder). Trong thiết kế này, vít tải cấp liệu kín được lựa chọn nhờ khả năng cấp liệu liên tục, điều chỉnh lưu lượng dễ dàng bằng thay đổi tốc độ quay, và có khả năng tạo nút liệu (material plug) tự nhiên để ngăn khí lọt vào. Phần đầu của hệ thống vít tải hai cấp sẽ đảm nhận đồng thời vai trò cấp liệu và tiền nhiệt phân.
+
+\subsection{Buồng phản ứng nhiệt phân}
+
+Buồng phản ứng nhiệt phân là thiết bị trung tâm của toàn hệ thống, nơi diễn ra quá trình phân hủy nhiệt sinh khối để tạo ra biochar, bio-oil và syngas. Trong thiết kế kết hợp thùng quay và vít tải hai cấp, buồng phản ứng bao gồm ba thành phần chính: vít tải cấp 1 (tiền xử lý), thùng quay (nhiệt phân chính) và vít tải cấp 2 (hoàn thiện và làm mát). Nhiệt được cung cấp gián tiếp qua thành thiết bị từ bên ngoài, đảm bảo môi trường yếm khí bên trong buồng phản ứng. Chi tiết cấu tạo sẽ được trình bày trong các mục tiếp theo của chương này.
+
+\subsection{Hệ thống ngưng tụ thu hồi bio-oil}
+
+Hơi nhiệt phân thoát ra từ buồng phản ứng là hỗn hợp phức tạp gồm các hơi hữu cơ ngưng tụ được (condensable vapors) và các khí không ngưng tụ (non-condensable gases). Hệ thống ngưng tụ có nhiệm vụ làm lạnh hỗn hợp hơi này để thu hồi phần ngưng tụ dưới dạng bio-oil, đồng thời tách riêng phần khí không ngưng tụ (syngas) để xử lý hoặc tuần hoàn.
+
+Hệ thống ngưng tụ thường bao gồm nhiều cấp để tối đa hóa hiệu suất thu hồi bio-oil. Cấp ngưng tụ thứ nhất sử dụng thiết bị trao đổi nhiệt ống chùm (shell and tube heat exchanger) hoặc bình ngưng kiểu phun (spray condenser) để làm mát hơi từ nhiệt độ 350--450°C xuống 100--150°C, thu hồi phần dầu nặng (tar nặng). Cấp ngưng tụ thứ hai tiếp tục làm mát xuống 20--40°C bằng nước lạnh hoặc dung dịch glycol để thu hồi phần dầu nhẹ. Cuối cùng, một bộ lọc điện hoặc bộ tách sương (demister) được sử dụng để thu hồi các giọt aerosol mịn còn lại trong dòng khí.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Hinhve/Layout-of-the-pyrolysis-unit-connected-to-the-fractional-condensation-train-1-biomass.png}
+    \caption{Sơ đồ nguyên lý hệ thống ngưng tụ thu hồi bio-oil đa cấp}
+    \label{fig:so_do_he_thong_ngung_tu}
+\end{figure}
+
+\subsection{Hệ thống thu hồi và làm mát biochar}
+
+Biochar rời khỏi buồng phản ứng ở nhiệt độ cao (400--500°C) cần được làm mát trước khi lưu kho và đóng gói. Quá trình làm mát phải được thực hiện trong môi trường không có oxy để tránh biochar tự bốc cháy. Vít tải cấp 2 trong hệ thống vít tải hai cấp đảm nhận vai trò làm mát gián tiếp nhờ áo nước (water jacket) bao quanh thân vít, đưa nhiệt độ biochar xuống dưới 100°C. Biochar sau khi làm mát được vận chuyển bằng băng tải đến bunker chứa hoặc trực tiếp vào hệ thống đóng bao.
+
+\subsection{Hệ thống xử lý và tuần hoàn syngas}
+
+Syngas sau khi tách khỏi bio-oil qua hệ thống ngưng tụ vẫn còn chứa một số tạp chất như hạt bụi mịn, hơi nước và hợp chất lưu huỳnh. Trước khi sử dụng, syngas cần được xử lý qua bộ lọc bụi (cyclone, túi lọc) và bộ hấp phụ (nếu cần). Syngas sạch sau xử lý được đưa đến buồng đốt để đốt cháy, cung cấp nhiệt cho quá trình nhiệt phân. Việc tuần hoàn syngas giúp giảm đáng kể nhu cầu nhiên liệu bổ sung từ bên ngoài, nâng cao hiệu suất năng lượng tổng thể của hệ thống \cite{Basu2018}.
+
+\subsection{Hệ thống cấp nhiệt}
+
+Hệ thống cấp nhiệt có chức năng tạo ra và cung cấp năng lượng nhiệt cần thiết cho quá trình nhiệt phân và sấy nguyên liệu. Nguồn nhiệt chính đến từ buồng đốt syngas tuần hoàn, được bổ sung bằng nhiên liệu bên ngoài (gas, dầu hoặc sinh khối) trong giai đoạn khởi động hoặc khi lượng syngas không đủ. Khí nóng từ buồng đốt (nhiệt độ 600--800°C) được dẫn qua áo nhiệt (heating jacket) bao quanh buồng phản ứng thùng quay và vít tải, truyền nhiệt gián tiếp qua thành thép cho nguyên liệu bên trong. Khí nóng sau khi đã truyền nhiệt (nhiệt độ còn khoảng 200--300°C) được tận dụng cho quá trình sấy nguyên liệu trước khi thải ra ngoài qua ống khói.
+
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[
+        >=stealth,
+        node distance=1.5cm and 1.5cm,
+        block/.style={rectangle, draw, thick, fill=blue!10, text width=3cm, text centered, rounded corners, minimum height=1.5cm},
+        arrow/.style={->, thick}
+    ]
+        % Nodes
+        \node [block] (chuanbi) {Tiếp nhận \& Chuẩn bị NL (Sấy)};
+        \node [block, right=of chuanbi] (caplieu) {Cấp liệu \& Tiền NP};
+        \node [block, right=of caplieu, fill=red!10] (nhietphan) {Buồng phản ứng Nhiệt phân chính};
+        \node [block, right=of nhietphan, fill=green!10] (ngungtu) {Ngưng tụ \& Thu hồi Bio-oil};
+        
+        \node [block, below=2cm of nhietphan] (biochar) {Làm mát \& Thu hồi Biochar};
+        \node [block, above=2cm of ngungtu, fill=yellow!10] (syngas) {Xử lý Syngas};
+        \node [block, above=2cm of caplieu, fill=orange!10] (capnhiet) {Buồng đốt (Cấp nhiệt)};
+        
+        \node [below=0.8cm of biochar, font=\bfseries] (outchar) {Biochar};
+        \node [below=0.8cm of ngungtu, font=\bfseries] (outoil) {Bio-oil};
+        \node [left=1.5cm of chuanbi, font=\bfseries] (inbiomass) {Sinh khối};
+        
+        % Arrows
+        \draw [arrow] (inbiomass) -- (chuanbi);
+        \draw [arrow] (chuanbi) -- (caplieu);
+        \draw [arrow] (caplieu) -- (nhietphan);
+        \draw [arrow] (nhietphan) -- node[right]{Chất rắn} (biochar);
+        \draw [arrow] (nhietphan) -- node[above]{Khí} (ngungtu);
+        \draw [arrow] (ngungtu) -- (outoil);
+        \draw [arrow] (biochar) -- (outchar);
+        \draw [arrow] (ngungtu) -- node[right]{Syngas} (syngas);
+        \draw [arrow] (syngas) -- node[above]{Khí sạch} (capnhiet);
+        \draw [arrow] (capnhiet) -- node[left]{Khí nóng} (nhietphan);
+        
+        % Mũi tên đứt nét: khí thải từ buồng đốt đến sấy
+        \draw [->, thick, dashed] (capnhiet.west) -| node[above, near start]{Khí thải sấy} (chuanbi.north);
+        
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ khối tổng thể của hệ thống nhiệt phân chậm liên tục}
+    \label{fig:so_do_khoi_tong_the}
+\end{figure}
+
+\section{Lựa chọn và phân tích sơ đồ công nghệ}
+
+\subsection{Phương án 1: Thùng quay đơn}
+
+Phương án đầu tiên sử dụng thùng quay đơn làm buồng phản ứng chính, kết hợp với vít tải cấp liệu và vít tải tháo biochar riêng biệt. Trong phương án này, thùng quay phải đảm nhận toàn bộ quá trình từ sấy, tiền nhiệt phân đến nhiệt phân hoàn toàn, đòi hỏi chiều dài thùng lớn hoặc tốc độ quay rất chậm để đảm bảo thời gian lưu đủ. Ưu điểm của phương án này là cấu trúc đơn giản, ít thiết bị, dễ vận hành. Tuy nhiên, nhược điểm là khó kiểm soát gradient nhiệt độ dọc theo chiều dài thùng, hiệu suất truyền nhiệt không đều, và kích thước thiết bị lớn.
+
+\subsection{Phương án 2: Vít tải hai cấp đơn}
+
+Phương án thứ hai sử dụng hệ thống vít tải hai cấp làm buồng phản ứng duy nhất, không có thùng quay. Vít tải cấp 1 thực hiện sấy và tiền nhiệt phân ở 200--350°C, vít tải cấp 2 thực hiện nhiệt phân chính ở 450--550°C. Ưu điểm là thiết kế compact, kiểm soát nhiệt độ từng giai đoạn tốt, và chi phí chế tạo thấp hơn. Nhược điểm là khả năng trộn đều nguyên liệu hạn chế (vít tải vận chuyển theo kiểu đẩy, ít trộn), truyền nhiệt chủ yếu qua thành ống nên hạn chế với lớp vật liệu dày, và năng suất bị giới hạn bởi đường kính vít.
+
+\subsection{Phương án 3: Kết hợp thùng quay và vít tải hai cấp (được lựa chọn)}
+
+Phương án thứ ba, cũng là phương án được lựa chọn trong thiết kế này, kết hợp ưu điểm của cả hai loại thiết bị. Trong phương án này, vít tải cấp 1 đảm nhận giai đoạn tiền xử lý (sấy và tiền nhiệt phân ở 200--350°C), thùng quay đảm nhận giai đoạn nhiệt phân chính (400--550°C), và vít tải cấp 2 đảm nhận giai đoạn hoàn thiện cacbon hóa và làm mát biochar. Sự kết hợp này mang lại nhiều ưu điểm vượt trội \cite{Campuzano2019}.
+
+Thứ nhất, việc tách riêng giai đoạn tiền xử lý ra vít tải cấp 1 giúp giảm tải cho thùng quay, cho phép thùng quay hoạt động ở chế độ tối ưu cho nhiệt phân chính. Hơi nước bay ra trong giai đoạn sấy được tách riêng và không pha trộn với hơi nhiệt phân, giúp nâng cao chất lượng bio-oil thu được. Thứ hai, thùng quay với cơ chế trộn liên tục nhờ chuyển động quay và cánh nâng liệu đảm bảo sự tiếp xúc đều giữa nguyên liệu và bề mặt truyền nhiệt, khắc phục hạn chế truyền nhiệt của vít tải đơn. Thứ ba, vít tải cấp 2 với áo nước làm mát vừa hoàn thiện quá trình cacbon hóa vừa thu hồi nhiệt từ biochar nóng, góp phần nâng cao hiệu suất năng lượng tổng thể. Thứ tư, toàn bộ hệ thống kín đảm bảo môi trường yếm khí liên tục, tránh sự xâm nhập của oxy. Cuối cùng, mỗi phân hệ có thể được tối ưu hóa độc lập về nhiệt độ, tốc độ và thời gian lưu.
+
+Dòng nguyên liệu và sản phẩm trong sơ đồ công nghệ được lựa chọn di chuyển theo trình tự: nguyên liệu thô từ bunker chứa được cấp vào đầu vào vít tải cấp 1 bằng vít tải cấp liệu kín, di chuyển qua vùng sấy và tiền nhiệt phân trong vít tải cấp 1, sau đó được chuyển sang thùng quay qua cơ cấu nối kín khí. Trong thùng quay, nguyên liệu trải qua quá trình nhiệt phân chính, hơi nhiệt phân thoát ra được dẫn đến hệ thống ngưng tụ, biochar rơi vào đầu vào vít tải cấp 2 để làm mát và tháo ra. Syngas sau ngưng tụ được tuần hoàn về buồng đốt để cấp nhiệt cho hệ thống.
+
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[
+        >=stealth,
+        equipment/.style={rectangle, draw, thick, fill=gray!20, minimum height=1.2cm, text centered, text width=3cm},
+        arrow/.style={->, thick}
+    ]
+        % Equipment
+        \node [equipment, fill=yellow!20] (screw1) {Vít tải cấp 1 \\ (Sấy + Tiền NP)};
+        \node [equipment, above=0.5cm of screw1] (hopper) {Bunker nguyên liệu};
+        \node [equipment, right=1.5cm of screw1, fill=red!20, minimum width=4cm, minimum height=2cm] (kiln) {Thùng quay \\ (Nhiệt phân chính)};
+        \node [equipment, below=1.5cm of kiln, fill=blue!20] (screw2) {Vít tải cấp 2 \\ (Làm mát Biochar)};
+        \node [equipment, right=1.5cm of kiln, fill=green!20] (condenser) {Hệ thống Ngưng tụ};
+        \node [equipment, above=1.5cm of kiln, fill=orange!20] (burner) {Buồng đốt Syngas};
+        
+        % Connections
+        \draw [arrow] (hopper) -- (screw1);
+        \draw [arrow] (screw1) -- node[above]{NL sấy} (kiln);
+        \draw [arrow] (kiln) -- node[right]{Biochar nóng} (screw2);
+        \draw [arrow] (kiln) -- node[above]{Khí} (condenser);
+        \draw [arrow] (condenser) |- node[right, near start]{Syngas} (burner);
+        \draw [arrow] (burner) -- node[right]{Khí nóng} (kiln);
+        % Mũi tên nhiệt tận dụng: đi từ burner sang trái rồi xuống dưới tới screw1
+        \draw [->, thick, dashed] (burner.west) -- ++(-5.5,0) |- node[left, near start, text width=2cm, align=center]{Khí nóng\\tận dụng} (screw1.west);
+        
+        % Outputs
+        \draw [arrow] (condenser) -- ++(2.5,0) node[right, font=\bfseries] {Bio-oil};
+        \draw [arrow] (screw2) -- ++(0,-1.5) node[below, font=\bfseries] {Biochar nguội};
+        \draw [arrow] (screw1.south) -- ++(0,-1) node[below, font=\bfseries] {Hơi nước \& Khí phụ};
+        
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ công nghệ kết hợp buồng phản ứng thùng quay và vít tải hai cấp}
+    \label{fig:so_do_cong_nghe_lua_chon}
+\end{figure}
+
+\section{Cấu tạo chi tiết buồng phản ứng thùng quay}
+
+Buồng phản ứng thùng quay trong hệ thống nhiệt phân chậm có cấu tạo gồm các bộ phận chính: thân thùng hình trụ, áo nhiệt bao ngoài, cánh nâng liệu bên trong, hệ thống con lăn đỡ và dẫn hướng, vành lăn, vành răng truyền động, hệ thống làm kín hai đầu, và cơ cấu truyền động \cite{Li2004}.
+
+\textit{Thân thùng} là ống thép hình trụ dài, đặt nghiêng so với phương ngang một góc nhỏ (thường 1--3°) để tạo điều kiện cho nguyên liệu di chuyển từ đầu cao (đầu vào) xuống đầu thấp (đầu ra) nhờ trọng lực. Thân thùng được chế tạo từ thép chịu nhiệt (thường là thép hợp kim Cr-Mo hoặc thép không gỉ chịu nhiệt AISI 310/316) do phải chịu nhiệt độ cao lên đến 550--600°C trong thời gian dài. Chiều dày thành thùng thường từ 10--20 mm tùy đường kính, được tính toán đảm bảo độ bền cơ học và độ cứng vững khi quay ở nhiệt độ cao. Tỷ lệ chiều dài trên đường kính (L/D) của thùng quay nhiệt phân thường nằm trong khoảng 4--10, phổ biến nhất là 6--8.
+
+\textit{Áo nhiệt (heating jacket)} bao quanh phần lớn chiều dài thân thùng, tạo thành không gian dạng vành khuyên giữa thân thùng trong và vỏ ngoài. Khí nóng từ buồng đốt syngas được dẫn vào không gian này, chảy ngược chiều hoặc cùng chiều với nguyên liệu, truyền nhiệt qua thành thùng cho nguyên liệu bên trong. Thiết kế áo nhiệt đảm bảo phân bố nhiệt đều dọc theo chiều dài, thường bao gồm các vách ngăn hoặc cánh dẫn hướng để tạo dòng chảy xoáy, tăng cường trao đổi nhiệt đối lưu. Vỏ ngoài áo nhiệt được bọc lớp bảo ôn cách nhiệt (thường bằng bông khoáng hoặc bông gốm, dày 100--200 mm) để giảm tổn thất nhiệt ra môi trường.
+
+\textit{Cánh nâng liệu (lifters/flights)} là các tấm thép được hàn hoặc bắt bu-lông vào mặt trong thân thùng, chạy dọc theo chiều dài. Khi thùng quay, cánh nâng liệu nâng nguyên liệu lên cao rồi rải xuống tạo thành màn liệu (curtain of material), tăng cường diện tích tiếp xúc giữa nguyên liệu và bề mặt nóng cũng như không gian khí nóng bên trong. Hình dạng và số lượng cánh nâng liệu ảnh hưởng quan trọng đến chất lượng trộn và hiệu suất truyền nhiệt. Các dạng cánh phổ biến gồm cánh thẳng (straight), cánh hình chữ L (L-shape) và cánh hình chữ T. Số lượng cánh thường từ 6--12 cánh phân bố đều quanh chu vi, tùy đường kính thùng.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Hinhve/bo-tri-canh-nang-va-nguyen-lieu-trong-thung-quay.png}
+    \caption{Bố trí các cánh nâng liệu và sự phân bố nguyên liệu bên trong thùng quay}
+    \label{fig:canh_nang_lieu_thung_quay}
+\end{figure}
+
+\textit{Hệ thống con lăn đỡ và vành lăn} giữ cho thùng quay ổn định trong quá trình vận hành. Thùng được đặt trên hai hoặc ba cặp con lăn đỡ (riding rings / support rollers), mỗi cặp gồm hai con lăn đặt lệch nhau tạo thành gối đỡ hình chữ V. Vành lăn (tyre / riding ring) là vòng thép lớn được gắn quanh thân thùng tại các vị trí đặt con lăn đỡ. Con lăn chặn ngang (thrust rollers) ngăn thùng trượt dọc trục do sự nghiêng. Toàn bộ hệ thống con lăn phải chịu tải trọng lớn (trọng lượng thùng, nguyên liệu và cánh nâng liệu) ở nhiệt độ cao.
+
+\textit{Hệ thống truyền động} truyền mô-men xoắn từ động cơ điện đến thùng quay thông qua bộ giảm tốc và cặp bánh răng. Vành răng (girth gear) được gắn quanh thân thùng ăn khớp với bánh răng nhỏ (pinion) nối với hộp giảm tốc. Tốc độ quay của thùng thường nằm trong khoảng 1--5 vòng/phút, tương ứng với tốc độ vòng ngoài khoảng 0,3--1,5 m/s. Hệ thống truyền động phải được thiết kế với mô-men khởi động đủ lớn (thường gấp 1,5--2 lần mô-men vận hành) và có bộ truyền động phụ (auxiliary drive) cho việc quay chậm khi bảo trì hoặc dừng lò.
+
+\textit{Hệ thống làm kín hai đầu} là bộ phận then chốt đảm bảo tính kín khí của buồng phản ứng, ngăn không cho oxy xâm nhập vào và khí nhiệt phân rò rỉ ra ngoài. Do thùng quay liên tục trong khi hai đầu nối với các bộ phận cố định (vít tải cấp liệu, ống dẫn hơi), các vòng đệm kín đặc biệt (seals) phải được sử dụng. Các loại seal phổ biến gồm: spring-loaded graphite seal, labyrinth seal, và compressed packing seal. Hệ thống kín khí thường được bổ sung bằng việc duy trì áp suất dương nhẹ bên trong thùng (10--50~mmH$_2$O) bằng cách bơm khí trơ (\ce{N2}) hoặc điều chỉnh áp suất hơi ra.
+
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[scale=0.8, transform shape]
+        % Thân thùng (nghiêng một góc)
+        \begin{scope}[rotate=-5]
+            % Vỏ áo nhiệt
+            \draw[fill=orange!10, thick] (1,-1.2) rectangle (9,1.2);
+            % Thân thùng chính
+            \draw[fill=gray!20, thick] (0,-0.8) rectangle (10,0.8);
+            
+            % Vành lăn
+            \draw[fill=gray!60, thick] (2,-1) rectangle (2.5,1);
+            \draw[fill=gray!60, thick] (7.5,-1) rectangle (8,1);
+            
+            % Vành răng
+            \draw[fill=black!70, thick] (4.5,-1.1) rectangle (5,1.1);
+            
+            % Trục và vật liệu bên trong (minh họa)
+            \draw[thick, dashed] (0,0) -- (10,0);
+            
+            % Định vị các tọa độ chú thích theo khung xoay
+            \coordinate (c_than) at (6, 0.8);
+            \coordinate (c_ao) at (8.5, 1.2);
+            \coordinate (c_vanh_lan) at (2.25, 1.0);
+            \coordinate (c_vanh_rang) at (4.75, 1.1);
+        \end{scope}
+        
+        % Con lăn đỡ: đặt ở phía dưới các vành lăn (x=2.25 và x=7.75, điều chỉnh theo rotate=-5)
+        \draw[fill=gray!40, thick] (2.05,-1.6) circle (0.4);
+        \draw[fill=gray!40, thick] (7.60,-1.85) circle (0.4); % x dịch nhẹ do xoay -5°
+        
+        % Động cơ (gear)
+        \draw[fill=blue!20, thick] (4.75,-1.8) circle (0.3);
+        
+        % Chú thích -- phía trái và nhập liệu
+        \node at (-1.8, 0.3) [font=\bfseries] {NL vào};
+        \draw[->, thick] (-0.8, 0.3) -- (-0.1, 0.15);
+        
+        \node at (11.5, -1.2) [font=\bfseries] {Sản phẩm ra};
+        \draw[->, thick] (10.0, -0.5) -- (10.6, -0.9);
+        
+        % Nhãn chú thích -- tách bên trên và bên dưới để tránh chồng
+        % Phía trên (sử dụng tọa độ tuyệt đối đã xoay):
+        \draw[<-] (c_than) -- ++(0.5, 1.1) -- ++(0.5, 0) node[right, font=\small] {Thân thùng};
+        \draw[<-] (c_ao) -- ++(0.5, 0.9) -- ++(0.5, 0) node[right, font=\small] {Áo nhiệt};
+        \draw[<-] (c_vanh_lan) -- ++(-0.5, 0.8) -- ++(-0.5, 0) node[left, font=\small] {Vành lăn};
+        \draw[<-] (c_vanh_rang) -- ++(-0.5, 0.8) -- ++(-0.5, 0) node[left, font=\small] {Vành răng};
+        % Phía dưới:
+        \draw[<-] (2.05, -1.6) -- ++(-0.8, -0.6) node[left, font=\small] {Con lăn đỡ};
+        \draw[<-] (4.75, -1.8) -- ++(0.8, -0.6) node[right, font=\small] {Cơ cấu truyền động};
+    \end{tikzpicture}
+    }
+    \caption{Cấu tạo chi tiết buồng phản ứng thùng quay}
+    \label{fig:cau_tao_thung_quay}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Hinhve/rotary-kiln-sealing-system-pic.jpg}
+    \caption{Chi tiết cơ cấu làm kín (seal) đầu vào và đầu ra của thùng quay}
+    \label{fig:co_cau_lam_kin_thung_quay}
+\end{figure}
+
+\section{Cấu tạo chi tiết hệ thống vít tải hai cấp}
+
+\subsection{Vít tải cấp 1 — Tiền nhiệt phân và sấy nguyên liệu}
+
+Vít tải cấp 1 có chức năng tiếp nhận nguyên liệu từ hệ thống cấp liệu, sấy (thoát ẩm) và thực hiện giai đoạn tiền nhiệt phân ở nhiệt độ 200--350°C trước khi đưa nguyên liệu vào thùng quay. Cấu tạo bao gồm: trục vít (screw shaft) bằng thép chịu nhiệt, cánh vít xoắn (flight/helix) được hàn lên trục, ống bao ngoài (trough/casing), và áo nhiệt bao quanh ống \cite{Campuzano2019}.
+
+Trục vít có đường kính thường từ 50--100 mm, cánh vít có đường kính ngoài tương ứng với đường kính ống bao (thường 150--400 mm cho quy mô pilot đến công nghiệp nhỏ). Khe hở giữa mép cánh vít và thành ống bao khoảng 2--5 mm, đủ nhỏ để tạo nút liệu kín khí nhưng không quá nhỏ gây kẹt do giãn nở nhiệt. Bước vít (pitch) thường bằng 0,8--1,2 lần đường kính cánh vít, và tốc độ quay từ 5--30 vòng/phút. Hệ số điền đầy (fill factor) thường duy trì ở mức 25--40\% tiết diện ngang.
+
+Áo nhiệt của vít tải cấp 1 được chia thành hai vùng: vùng sấy (đầu vào, nhiệt độ thành 120--200°C) và vùng tiền nhiệt phân (phần sau, nhiệt độ thành 250--350°C). Khí nóng từ khí thải sau áo nhiệt thùng quay (nhiệt độ còn 250--350°C) được dẫn qua áo nhiệt vít tải cấp 1, tận dụng tối đa năng lượng nhiệt. Hơi nước và khí nhẹ thoát ra từ giai đoạn sấy và tiền nhiệt phân được thu gom qua ống thoát hơi bố trí phía trên thân vít và dẫn đến hệ thống xử lý hoặc ống khói.
+
+\subsection{Vít tải cấp 2 — Hoàn thiện cacbon hóa và làm mát biochar}
+
+Vít tải cấp 2 tiếp nhận biochar nóng từ đầu ra thùng quay (nhiệt độ 450--500°C) và thực hiện hai nhiệm vụ: tiếp tục quá trình cacbon hóa ở phần đầu và làm mát biochar ở phần sau trước khi tháo ra ngoài. Cấu tạo cơ bản tương tự vít tải cấp 1, nhưng có một số khác biệt quan trọng.
+
+Phần đầu vít tải cấp 2 (khoảng 1/3 chiều dài) được bao bọc bởi áo nhiệt với khí nóng từ buồng đốt, duy trì nhiệt độ 450--550°C để hoàn thiện quá trình cacbon hóa lignin. Phần còn lại (khoảng 2/3 chiều dài) được bao bọc bởi áo nước làm mát, trong đó nước tuần hoàn hấp thu nhiệt từ biochar, đưa nhiệt độ biochar giảm dần từ 450°C xuống dưới 80°C tại đầu ra. Nước nóng thu hồi từ áo nước (nhiệt độ 60--80°C) có thể được tận dụng cho các mục đích cấp nhiệt phụ trợ hoặc sấy nguyên liệu ở nhiệt độ thấp.
+
+Đầu ra của vít tải cấp 2 được trang bị van xoay kín khí (rotary airlock valve) để ngăn không khí xâm nhập ngược vào hệ thống khi biochar được tháo ra. Biochar sau khi tháo ra có thể được vận chuyển tiếp bằng băng tải hoặc rơi trực tiếp vào bunker chứa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Hinhve/vit-tai-co-ao-nuoc-lam-mat-Bootec.png}
+    \caption{Chi tiết cấu tạo vít tải làm mát cấp 2 với áo nước tuần hoàn}
+    \label{fig:vit_tai_lam_mat_biochar}
+\end{figure}
+
+\subsection{Cơ cấu nối giữa các cấp}
+
+Cơ cấu nối giữa vít tải cấp 1 và thùng quay, cũng như giữa thùng quay và vít tải cấp 2, phải đảm bảo hai yêu cầu: kín khí tuyệt đối và cho phép chuyển động tương đối giữa phần quay (thùng) và phần cố định (vít tải). Giải pháp kỹ thuật thường dùng là khớp nối mềm kết hợp vòng đệm graphit chịu nhiệt, cho phép dịch chuyển nhỏ do giãn nở nhiệt đồng thời duy trì độ kín. Phần nối từ vít tải cấp 1 vào thùng quay thường bố trí ở đầu cao của thùng, nguyên liệu rơi vào trong thùng nhờ trọng lực. Phần nối từ thùng quay sang vít tải cấp 2 bố trí ở đầu thấp, biochar được nâng bởi cánh nâng liệu và đổ vào phễu dẫn xuống đầu vào vít tải cấp 2.
+
+\end{document}

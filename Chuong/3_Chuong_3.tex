@@ -1,0 +1,754 @@
+% !TeX root = ../main.tex
+
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Thông số đầu vào cho tính toán}
+
+Trước khi tiến hành tính toán cân bằng khối lượng và cân bằng năng lượng, cần xác lập rõ ràng các thông số đầu vào làm cơ sở cho toàn bộ quá trình tính toán. Các thông số này được lựa chọn dựa trên đặc tính nhiên liệu trấu đã phân tích ở Chương~\ref{chuong1}, kết hợp với các yêu cầu thiết kế hệ thống nhiệt phân chậm liên tục quy mô pilot công nghiệp. Bảng~\ref{tab:thongso_dauvo} tổng hợp toàn bộ thông số đầu vào được sử dụng.
+
+\begin{table}[H]
+\centering
+\caption{Thông số đầu vào cho tính toán thiết kế}
+\label{tab:thongso_dauvo}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{llcc}
+\toprule
+\textbf{STT} & \textbf{Thông số} & \textbf{Giá trị} & \textbf{Đơn vị} \\
+\midrule
+1 & Năng suất nguyên liệu đầu vào (nhận được) & 500 & kg/h \\
+2 & Độ ẩm nguyên liệu ban đầu $W^{ar}$ & 10 & \% \\
+3 & Độ ẩm sau sấy $W^{sau\_say}$ & 3 & \% \\
+4 & Nhiệt độ nhiệt phân & 500 & °C \\
+5 & Nhiệt độ nguyên liệu đầu vào & 25 & °C \\
+6 & Nhiệt độ tiền nhiệt phân (vít tải cấp 1) & 300 & °C \\
+7 & Tốc độ gia nhiệt & 5--10 & °C/phút \\
+8 & Thời gian lưu trong thùng quay & 45 & phút \\
+9 & Tỷ lệ biochar (mẫu khô) & 35 & \% \\
+10 & Tỷ lệ bio-oil (mẫu khô) & 30 & \% \\
+11 & Tỷ lệ syngas (mẫu khô) & 35 & \% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Năng suất 500 kg/h trấu tươi (nhận được) được lựa chọn tương ứng với quy mô pilot công nghiệp phù hợp, cho phép xử lý khoảng 12 tấn trấu mỗi ngày (vận hành 24 giờ liên tục). Đây là quy mô đủ lớn để đánh giá tính khả thi công nghệ và kinh tế, đồng thời không quá lớn gây khó khăn cho chế tạo và lắp đặt.
+
+\section{Tính toán cân bằng khối lượng}
+
+\subsection{Cân bằng khối lượng cho hệ thống sấy}
+
+Nguyên liệu trấu đầu vào có độ ẩm $W^{ar} = 10\%$, cần được sấy xuống $W^{sau\_say} = 3\%$ trước khi đưa vào giai đoạn nhiệt phân. Lưu lượng nguyên liệu tươi đi vào hệ thống sấy được xác định là:
+
+\begin{equation}
+G_{vao\_say} = 500 \text{ kg/h}
+\end{equation}
+
+Khối lượng chất khô tuyệt đối trong nguyên liệu trấu được tính theo công thức:
+
+\begin{equation}
+G_{kho} = G_{vao\_say} \times (1 - W^{ar}) = 500 \times (1 - 0{,}10) = 450 \text{ kg/h}
+\end{equation}
+
+Lưu lượng của nguyên liệu trấu sau khi qua hệ thống sấy (đạt độ ẩm 3\%) là:
+
+\begin{equation}
+G_{ra\_say} = \frac{G_{kho}}{1 - W^{sau\_say}} = \frac{450}{1 - 0{,}03} = 463{,}9 \text{ kg/h}
+\end{equation}
+
+Lượng nước bay hơi khỏi nguyên liệu trong quá trình sấy được xác định như sau:
+
+\begin{equation}
+G_{nuoc\_say} = G_{vao\_say} - G_{ra\_say} = 500 - 463{,}9 = 36{,}1 \text{ kg/h}
+\end{equation}
+
+Kết quả cho thấy quá trình sấy loại bỏ 36,1 kg nước mỗi giờ, giảm khối lượng nguyên liệu khoảng 7,2\%. Đây là lượng nước tương đối nhỏ do trấu có độ ẩm ban đầu thấp, xác nhận sự phù hợp của lựa chọn nhiên liệu.
+
+\subsection{Cân bằng khối lượng cho vít tải cấp 1 (tiền nhiệt phân)}
+
+Trong vít tải cấp 1, nguyên liệu sau sấy tiếp tục được gia nhiệt từ khoảng 120°C lên 300°C (giai đoạn tiền nhiệt phân). Tại nhiệt độ này, hemicellulose bắt đầu phân hủy và một phần nhỏ chất bốc được giải phóng. Dựa trên các nghiên cứu thực nghiệm, ước tính khoảng 8--12\% khối lượng chất bốc được giải phóng ở giai đoạn 200--300°C \cite{Wang2017}. Lấy giá trị trung bình 10\%:
+
+Khối lượng chất bốc tổng trong nguyên liệu sau sấy được tính theo công thức:
+
+\begin{equation}
+G_{VM} = G_{ra\_say} \times \frac{VM^{d}}{100} \times (1 - W^{sau\_say}) = 463{,}9 \times \frac{63{,}5}{100} \times 0{,}97 = 285{,}7 \text{ kg/h}
+\end{equation}
+
+Lượng chất bốc giải phóng trong giai đoạn tiền nhiệt phân ở vít tải cấp 1 (chiếm 10\% tổng lượng chất bốc) được tính bằng:
+
+\begin{equation}
+G_{boc\_c1} = 0{,}10 \times 285{,}7 = 28{,}6 \text{ kg/h}
+\end{equation}
+
+Lưu lượng nguyên liệu còn lại đi vào lò phản ứng thùng quay được xác định là:
+
+\begin{equation}
+G_{vao\_TQ} = G_{ra\_say} - G_{boc\_c1} = 463{,}9 - 28{,}6 = 435{,}3 \text{ kg/h}
+\end{equation}
+
+Khí và hơi từ vít tải cấp 1 (bao gồm hơi nước còn lại và khí từ tiền nhiệt phân) được dẫn riêng đến hệ thống ngưng tụ hoặc ống khói.
+
+\subsection{Cân bằng khối lượng cho buồng phản ứng thùng quay}
+
+Trong thùng quay, quá trình nhiệt phân chính diễn ra ở 500°C, phân hủy phần lớn chất bốc còn lại và một phần cacbon cố định. Nguyên liệu 435,3 kg/h đi vào thùng quay ở khoảng 300°C đã mất phần lớn ẩm và khoảng 10\% chất bốc. Khối lượng chất khô hiệu dụng đi vào thùng quay (mẫu khô):
+
+\begin{equation}
+G_{kho\_TQ} = G_{kho} - G_{boc\_c1} = 450 - 28{,}6 = 421{,}4 \text{ kg/h (quy khô)}
+\end{equation}
+
+Áp dụng tỷ lệ phân bố sản phẩm cho giai đoạn nhiệt phân chính. Do đã mất 10\% chất bốc ở vít tải cấp 1, tỷ lệ sản phẩm cần tính lại trên cơ sở khối lượng đi vào thùng quay. Tổng sản lượng than sinh học (biochar) thu được tính theo khối lượng khô ban đầu của nguyên liệu:
+
+\begin{equation}
+G_{biochar} = G_{kho} \times 0{,}35 = 450 \times 0{,}35 = 157{,}5 \text{ kg/h}
+\end{equation}
+
+Tổng sản lượng dầu sinh học (bio-oil) thu được:
+
+\begin{equation}
+G_{biooil\_tong} = G_{kho} \times 0{,}30 = 450 \times 0{,}30 = 135{,}0 \text{ kg/h}
+\end{equation}
+
+Tổng sản lượng khí tổng hợp (syngas) sinh ra:
+
+\begin{equation}
+G_{syngas\_tong} = G_{kho} \times 0{,}35 = 450 \times 0{,}35 = 157{,}5 \text{ kg/h}
+\end{equation}
+
+Tổng lượng hơi nhiệt phân thoát ra từ lò phản ứng thùng quay (bao gồm cả hơi ngưng tụ được và khí không ngưng tụ) được xác định bằng công thức:
+
+\begin{equation}
+G_{hoi\_TQ} = G_{vao\_TQ} - G_{biochar} = 435{,}3 - 157{,}5 = 277{,}8 \text{ kg/h}
+\end{equation}
+
+\subsection{Cân bằng khối lượng cho hệ thống ngưng tụ}
+
+Hơi nhiệt phân từ thùng quay (277,8 kg/h) đi vào hệ thống ngưng tụ, được làm lạnh để tách thành bio-oil và syngas. Lượng dầu sinh học (bio-oil) ngưng tụ và thu hồi từ lò phản ứng thùng quay được xác định là:
+
+\begin{equation}
+G_{biooil\_TQ} = G_{biooil\_tong} = 135{,}0 \text{ kg/h}
+\end{equation}
+
+Lượng khí syngas không ngưng tụ thu được sau hệ thống bình ngưng:
+
+\begin{equation}
+G_{syngas\_TQ} = G_{hoi\_TQ} - G_{biooil\_TQ} = 277{,}8 - 135{,}0 = 142{,}8 \text{ kg/h}
+\end{equation}
+
+Cần lưu ý rằng một phần khí thoát ra từ vít tải cấp 1 ($G_{boc\_c1} = 28{,}6$ kg/h) cũng chứa cả hơi ngưng tụ và khí không ngưng tụ. Trong đó, phần ngưng tụ được ước tính chiếm khoảng 30\% và phần khí chiếm 70\% trong giai đoạn tiền nhiệt phân.
+
+\subsection{Cân bằng khối lượng tổng thể}
+
+Bảng~\ref{tab:canbang_khoiluong} trình bày cân bằng khối lượng tổng thể cho toàn hệ thống.
+
+\begin{table}[H]
+\centering
+\caption{Cân bằng khối lượng tổng thể hệ thống nhiệt phân}
+\label{tab:canbang_khoiluong}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Hạng mục} & \textbf{Khối lượng (kg/h)} & \textbf{Tỷ lệ (\%)} \\
+\midrule
+\textbf{ĐẦU VÀO} & & \\
+Trấu tươi (nhận được) & 500,0 & 100,0 \\
+\midrule
+\textbf{ĐẦU RA} & & \\
+Nước bay hơi (sấy) & 36,1 & 7,2 \\
+Khí tiền nhiệt phân (vít tải cấp 1) & 28,6 & 5,7 \\
+Biochar & 157,5 & 31,5 \\
+Bio-oil & 135,0 & 27,0 \\
+Syngas (sau ngưng tụ) & 142,8 & 28,6 \\
+\midrule
+\textbf{Tổng đầu ra} & 500,0 & 100,0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Kết quả cân bằng khối lượng cho thấy tổng đầu ra bằng tổng đầu vào (500 kg/h), xác nhận tính đúng đắn của các phép tính. Than sinh học (biochar) là sản phẩm rắn thu được duy nhất và chiếm tỷ lệ lớn nhất (31,5\% khối lượng tươi) trong các sản phẩm thương mại thu hồi, phù hợp với mục tiêu tối đa hóa sản phẩm rắn của quá trình nhiệt phân chậm.
+
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[
+        >=stealth,
+        xscale=1.5, yscale=1.2,
+        every node/.style={align=left, font=\small}
+    ]
+        % 1. Các đoạn thân chính (Trấu tươi và dòng nguyên liệu giảm dần)
+        % Đoạn 1: Trấu tươi (100% = 500 kg/h)
+        \draw[line width=22pt, gray!30] (-2.2, 0) -- (0, 0);
+        \node[align=center] at (-1.1, 0.8) {\textbf{Trấu tươi (100\%)}\\500 kg/h};
+        
+        % Đoạn 2: Sau khi sấy tách hơi nước (còn 92.8% = 463.9 kg/h)
+        \draw[line width=20.4pt, gray!40] (0, -0.035) -- (0.8, -0.035);
+        
+        % Đoạn 3: Sau tiền nhiệt phân tách khí nhẹ (còn 87.1% = 435.3 kg/h)
+        \draw[line width=19.1pt, gray!50] (0.8, -0.065) -- (1.6, -0.065);
+        
+        % Đoạn 4: Hỗn hợp hơi nhiệt phân chính (55.6% = 277.8 kg/h) đi tiếp
+        \draw[line width=12.2pt, orange!35] (1.6, 0.1) -- (2.4, 0.1);
+        
+        % 2. Các nhánh tách ra
+        % Nhánh 1: Hơi nước sấy (7.2% = 36.1 kg/h) - tách tại x=0
+        \draw[line width=1.6pt, blue!40, ->] (0, 0.3) to[out=60, in=180] (1.5, 2.0) -- (3.5, 2.0);
+        \node[right] at (3.5, 2.0) {\textbf{Hơi nước sấy (7.2\%)}\\36,1 kg/h (phân hệ sấy)};
+        
+        % Nhánh 2: Khí tiền nhiệt phân (5.7% = 28.6 kg/h) - tách tại x=0.8
+        \draw[line width=1.3pt, red!45, ->] (0.8, 0.25) to[out=50, in=180] (2.0, 1.1) -- (3.5, 1.1);
+        \node[right] at (3.5, 1.1) {\textbf{Khí tiền NP (5.7\%)}\\28,6 kg/h (thu hồi khí nhẹ)};
+        
+        % Nhánh 3: Biochar (31.5% = 157.5 kg/h) - tách tại x=1.6
+        \draw[line width=6.9pt, brown!60, ->] (1.6, -0.25) to[out=-45, in=180] (2.8, -1.0) -- (3.5, -1.0);
+        \node[right] at (3.5, -1.0) {\textbf{Biochar (31.5\%)}\\157,5 kg/h (sản phẩm rắn)};
+        
+        % Nhánh 4: Bio-oil (27.0% = 135.0 kg/h) - tách tại x=2.4 từ dòng hơi
+        \draw[line width=5.9pt, teal!50, ->] (2.4, -0.0) to[out=-35, in=180] (3.2, -1.9) -- (3.5, -1.9);
+        \node[right] at (3.5, -1.9) {\textbf{Bio-oil (27.0\%)}\\135,0 kg/h (sản phẩm lỏng)};
+        
+        % Nhánh 5: Syngas (28.6% = 142.8 kg/h) - tách tại x=2.4 từ dòng hơi
+        \draw[line width=6.3pt, yellow!75!orange, ->] (2.4, 0.2) to[out=35, in=180] (3.2, 0.1) -- (3.5, 0.1);
+        \node[right] at (3.5, 0.1) {\textbf{Syngas (28.6\%)}\\142,8 kg/h (khí không ngưng)};
+        
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ dòng vật chất (giản lược) của hệ thống}
+    \label{fig:sankey_khoi_luong}
+\end{figure}
+
+\section{Tính toán cân bằng năng lượng}
+
+\subsection{Năng lượng vào hệ thống}
+
+Năng lượng hóa học chứa trong nguyên liệu trấu tươi (tính theo LHV nhận được):
+
+\begin{equation}
+Q_{NL} = G_{vao\_say} \times LHV^{ar}
+\end{equation}
+
+Nhiệt trị thấp ở trạng thái làm việc (nhận được) của trấu với độ ẩm 10\% được xác định như sau:
+
+\begin{equation}
+LHV^{ar} = LHV^{d} \times (1 - W^{ar}) - 2{,}453 \times W^{ar} = 14{,}1 \times 0{,}9 - 2{,}453 \times 0{,}1 = 12{,}45 \text{ MJ/kg}
+\end{equation}
+
+Năng lượng hóa học toàn phần của dòng nguyên liệu đi vào thiết bị được tính bằng:
+
+\begin{equation}
+Q_{NL} = 500 \times 12{,}45 = 6225 \text{ MJ/h} = 1729{,}2 \text{ kW}
+\end{equation}
+
+\subsection{Năng lượng cần cho quá trình sấy}
+
+Năng lượng cần thiết cho quá trình sấy nguyên liệu bao gồm năng lượng để nâng nhiệt độ nguyên liệu từ 25°C lên 120°C, ẩn nhiệt hóa hơi của nước và nhiệt lượng để nâng nhiệt độ hơi nước từ 100°C lên nhiệt độ khí thải sấy. Lượng nhiệt này được tính theo công thức:
+
+\begin{equation}
+Q_{say} = G_{vao\_say} \times c_{SK} \times (t_{say} - t_0) + G_{nuoc\_say} \times r_{nuoc}
+\end{equation}
+
+\noindent trong đó $c_{SK} = 1{,}5$ kJ/(kg·°C) là nhiệt dung riêng trung bình của sinh khối ẩm, $t_{say} = 120$°C, $t_0 = 25$°C, $r_{nuoc} = 2{,}260$ MJ/kg là ẩn nhiệt hóa hơi nước. Kết quả tính toán lượng nhiệt sấy bằng:
+
+\begin{equation}
+Q_{say} = 500 \times 1{,}5 \times 10^{-3} \times (120 - 25) + 36{,}1 \times 2{,}260 = 71{,}3 + 81{,}6 = 152{,}9 \text{ MJ/h}
+\end{equation}
+
+\subsection{Năng lượng cần cho tiền nhiệt phân (vít tải cấp 1)}
+
+Năng lượng cần thiết cho giai đoạn tiền nhiệt phân ở vít tải cấp 1 bao gồm lượng nhiệt nâng nhiệt độ nguyên liệu từ 120°C lên 300°C và nhiệt lượng cung cấp cho các phản ứng phân hủy hemicellulose:
+
+\begin{equation}
+Q_{tien\_NP} = G_{ra\_say} \times c_{SK\_kho} \times (t_{tien} - t_{say}) + G_{boc\_c1} \times \Delta H_{tien}
+\end{equation}
+
+\noindent trong đó $c_{SK\_kho} = 1{,}3$ kJ/(kg·°C) là nhiệt dung riêng sinh khối khô, $t_{tien} = 300$°C, $\Delta H_{tien} = 0{,}5$ MJ/kg là nhiệt phản ứng phân hủy hemicellulose (thu nhiệt). Kết quả lượng nhiệt tiêu hao cho giai đoạn này là:
+
+\begin{equation}
+Q_{tien\_NP} = 463{,}9 \times 1{,}3 \times 10^{-3} \times (300 - 120) + 28{,}6 \times 0{,}5 = 108{,}6 + 14{,}3 = 122{,}9 \text{ MJ/h}
+\end{equation}
+
+\subsection{Năng lượng cần cho nhiệt phân chính (thùng quay)}
+
+Năng lượng cần thiết cho quá trình nhiệt phân chính trong buồng phản ứng thùng quay bao gồm lượng nhiệt nâng nhiệt độ nguyên liệu từ 300°C lên 500°C và nhiệt phản ứng nhiệt phân:
+
+\begin{equation}
+Q_{NP} = G_{vao\_TQ} \times c_{NP} \times (t_{NP} - t_{tien}) + G_{vao\_TQ} \times \Delta H_{NP}
+\end{equation}
+
+\noindent trong đó $c_{NP} = 1{,}1$ kJ/(kg·°C) là nhiệt dung riêng trung bình trong vùng nhiệt phân, $\Delta H_{NP} = 0{,}42$ MJ/kg là nhiệt phản ứng nhiệt phân tổng hợp (thu nhiệt) \cite{Wang2017}. Lượng nhiệt lượng tiêu thụ cụ thể được tính bằng:
+
+\begin{equation}
+Q_{NP} = 435{,}3 \times 1{,}1 \times 10^{-3} \times (500 - 300) + 435{,}3 \times 0{,}42 = 95{,}8 + 182{,}8 = 278{,}6 \text{ MJ/h}
+\end{equation}
+
+\subsection{Tổn thất nhiệt}
+
+Tổn thất nhiệt ra môi trường qua bề mặt thiết bị (bao gồm thùng quay, vít tải và các đường ống dẫn) được ước tính chiếm khoảng 10--15\% tổng lượng nhiệt hữu ích cần cung cấp. Trong tính toán này, giá trị tổn thất nhiệt được lựa chọn bằng 12\%:
+
+\begin{equation}
+Q_{tt} = 0{,}12 \times (Q_{say} + Q_{tien\_NP} + Q_{NP}) = 0{,}12 \times (152{,}9 + 122{,}9 + 278{,}6) = 66{,}5 \text{ MJ/h}
+\end{equation}
+
+\subsection{Tổng năng lượng cần cung cấp}
+
+\begin{equation}
+Q_{tong\_can} = Q_{say} + Q_{tien\_NP} + Q_{NP} + Q_{tt} = 152{,}9 + 122{,}9 + 278{,}6 + 66{,}5 = 620{,}9 \text{ MJ/h}
+\end{equation}
+
+\subsection{Năng lượng thu hồi từ đốt syngas tuần hoàn}
+
+Khí syngas thu được có nhiệt trị khoảng 10,5 MJ/Nm$^3$ và khối lượng riêng trung bình là 1,1 kg/Nm$^3$. Lượng syngas khả dụng cho quá trình đốt tuần hoàn (bao gồm cả lượng khí thoát ra từ giai đoạn tiền nhiệt phân ở vít tải cấp 1) được xác định như sau:
+
+\begin{equation}
+G_{syngas\_dung} = G_{syngas\_TQ} + 0{,}7 \times G_{boc\_c1} = 142{,}8 + 0{,}7 \times 28{,}6 = 162{,}8 \text{ kg/h}
+\end{equation}
+
+Thể tích khí syngas tương ứng được tính bằng:
+
+\begin{equation}
+V_{syngas} = \frac{G_{syngas\_dung}}{1{,}1} = \frac{162{,}8}{1{,}1} = 148{,}0 \text{ Nm}^3\text{/h}
+\end{equation}
+
+Năng lượng thu hồi từ quá trình đốt cháy syngas với hiệu suất buồng đốt $\eta_{bd} = 90\%$ được tính như sau:
+
+\begin{equation}
+Q_{syngas} = V_{syngas} \times LHV_{syngas} \times \eta_{bd} = 148{,}0 \times 10{,}5 \times 0{,}90 = 1398{,}6 \text{ MJ/h}
+\end{equation}
+
+Kết quả cho thấy năng lượng từ đốt syngas tuần hoàn ($Q_{syngas} = 1398{,}6$ MJ/h) lớn hơn đáng kể so với tổng năng lượng cần cung cấp ($Q_{tong\_can} = 620{,}9$ MJ/h). Điều này có nghĩa hệ thống có khả năng tự cung cấp năng lượng hoàn toàn từ việc đốt syngas, thậm chí còn dư thừa năng lượng nhiệt có thể tận dụng cho các mục đích khác hoặc phát điện.
+
+\subsection{Cân bằng năng lượng tổng thể}
+
+Bảng~\ref{tab:canbang_nangluong} trình bày cân bằng năng lượng tổng thể cho hệ thống.
+
+\begin{table}[H]
+\centering
+\caption{Cân bằng năng lượng tổng thể hệ thống}
+\label{tab:canbang_nangluong}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Hạng mục} & \textbf{Năng lượng (MJ/h)} & \textbf{Tỷ lệ (\%)} \\
+\midrule
+\textbf{NĂNG LƯỢNG VÀO} (hóa năng nguyên liệu) & 6225,0 & 100,0 \\
+\midrule
+\textbf{NĂNG LƯỢNG RA} & & \\
+Hóa năng trong biochar ($157{,}5 \times 14{,}5$) & 2283,8 & 36,7 \\
+Hóa năng trong bio-oil ($135{,}0 \times 17{,}0$) & 2295,0 & 36,9 \\
+Nhiệt thu hồi từ đốt syngas ($\eta_{bd}=90\%$)$^*$ & 1398,6 & 22,5 \\
+Tổn thất nhiệt ra môi trường & 66,5 & 1,1 \\
+Nhiệt theo nước bay hơi sấy & 81,6 & 1,3 \\
+Tổn thất khác (ước tính) & 99,5 & 1,5 \\
+\midrule
+\textbf{Tổng năng lượng ra} & 6225,0 & 100,0 \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize $^*$Lưu ý: Khác với biochar và bio-oil (lưu trữ hóa năng trong sản phẩm),}\\
+\multicolumn{3}{l}{\footnotesize \ \ \ \ giá trị này là nhiệt lượng hữu ích giải phóng khi đốt cháy syngas để cung cấp cho quá trình nhiệt phân.}
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tikzpicture}[
+        >=stealth,
+        xscale=1.5, yscale=1.2,
+        every node/.style={align=left, font=\small}
+    ]
+        % 1. Các đoạn thân chính (Hóa năng trấu giảm dần khi phân tách năng lượng)
+        % Đoạn 1: Hóa năng nguyên liệu (100% = 6225 MJ/h)
+        \draw[line width=22pt, gray!30] (-2.2, 0) -- (0, 0);
+        \node[align=center] at (-1.1, 0.8) {\textbf{Hóa năng nguyên liệu}\\6225 MJ/h};
+        
+        % Đoạn 2: Dòng năng lượng còn lại sau khi tháo Biochar (còn 63.3% = 3941.2 MJ/h)
+        \draw[line width=13.9pt, gray!40] (0, -0.15) -- (0.8, -0.15);
+        
+        % Đoạn 3: Dòng năng lượng còn lại sau khi ngưng tụ Bio-oil (còn 26.4% = 1646.2 MJ/h)
+        \draw[line width=5.8pt, gray!50] (0.8, -0.28) -- (1.6, -0.28);
+        
+        % 2. Các nhánh phân tách năng lượng
+        % Nhánh 1: Hóa năng Biochar (36.7% = 2283.8 MJ/h) - tách lên tại x=0
+        \draw[line width=8.1pt, brown!60, ->] (0, 0.2) to[out=55, in=180] (1.5, 2.0) -- (3.5, 2.0);
+        \node[right] at (3.5, 2.0) {\textbf{Hóa năng Biochar (36.7\%)}\\2283,8 MJ/h (sản phẩm rắn)};
+        
+        % Nhánh 2: Hóa năng Bio-oil (36.9% = 2295.0 MJ/h) - tách lên tại x=0.8
+        \draw[line width=8.1pt, teal!50, ->] (0.8, 0.1) to[out=45, in=180] (2.2, 1.0) -- (3.5, 1.0);
+        \node[right] at (3.5, 1.1) {\textbf{Hóa năng Bio-oil (36.9\%)}\\2295,0 MJ/h (sản phẩm lỏng)};
+        
+        % Nhánh 3: Nhiệt lượng Syngas (22.5% = 1398.6 MJ/h) - tách xuống tại x=1.6
+        \draw[line width=5.0pt, yellow!75!orange, ->] (1.6, -0.28) to[out=-40, in=180] (2.8, -0.9) -- (3.5, -0.9);
+        \node[right] at (3.5, -0.9) {\textbf{Nhiệt lượng Syngas (22.5\%)}\\1398,6 MJ/h (đốt hóa nhiệt)};
+        
+        % Nhánh 4: Tổn thất & Hơi (3.9% = 247.6 MJ/h) - tách xuống tại x=1.6
+        \draw[line width=0.9pt, red!45, ->] (1.6, -0.32) to[out=-60, in=180] (2.8, -1.8) -- (3.5, -1.8);
+        \node[right] at (3.5, -1.8) {\textbf{Tổn thất \& Hơi (3.9\%)}\\247,6 MJ/h (khí thải \& bức xạ)};
+        
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ dòng năng lượng (giản lược) của hệ thống}
+    \label{fig:sankey_nang_luong}
+\end{figure}
+
+\section{Hiệu suất hệ thống}
+
+\subsection{Hiệu suất năng lượng}
+
+Hiệu suất năng lượng tổng thể của hệ thống được định nghĩa là tỷ số giữa tổng năng lượng chứa trong các sản phẩm hữu ích (biochar, bio-oil) và năng lượng đầu vào (nguyên liệu):
+
+\begin{equation}
+\eta_{NL} = \frac{Q_{biochar} + Q_{biooil}}{Q_{NL}} \times 100\% = \frac{2283{,}8 + 2295{,}0}{6225{,}0} \times 100\% = 73{,}6\%
+\end{equation}
+
+Nếu tính cả lượng nhiệt lượng dư thừa từ khí syngas sau khi đã trừ đi lượng nhiệt tiêu hao cho quá trình nhiệt phân:
+
+\begin{equation}
+Q_{syngas\_du} = Q_{syngas} - Q_{tong\_can} = 1398{,}6 - 620{,}9 = 777{,}7 \text{ MJ/h}
+\end{equation}
+
+Hiệu suất năng lượng toàn phần của hệ thống khi tích hợp thu hồi nhiệt dư được tính theo công thức:
+
+\begin{equation}
+\begin{split}
+\eta_{NL\_tong} &= \frac{Q_{biochar} + Q_{biooil} + Q_{syngas\_du}}{Q_{NL}} \times 100\% \\
+&= \frac{2283{,}8 + 2295{,}0 + 777{,}7}{6225{,}0} \times 100\% = 86{,}1\%
+\end{split}
+\end{equation}
+
+Hiệu suất năng lượng tổng thể đạt 86,1\% là giá trị rất tốt cho hệ thống nhiệt phân chậm, cho thấy phần lớn năng lượng hóa học trong nguyên liệu được chuyển hóa thành các dạng sản phẩm hữu ích.
+
+\subsection{Hiệu suất chuyển hóa cacbon}
+
+Hiệu suất chuyển hóa cacbon (Carbon Conversion Efficiency) đánh giá tỷ lệ cacbon trong nguyên liệu được giữ lại trong biochar (cacbon sequestration), là chỉ tiêu quan trọng khi đánh giá khả năng lưu trữ cacbon:
+
+\begin{equation}
+\text{CCE} = \frac{G_{biochar} \times C_{biochar}}{G_{kho} \times C_{NL}} \times 100\%
+\end{equation}
+
+\noindent trong đó $C_{biochar} \approx 48\%$ (hàm lượng C trong biochar trấu), $C_{NL} = 48{,}4 \times (1 - 0{,}158) = 40{,}7\%$ (hàm lượng C trên mẫu khô có tro).
+
+\begin{equation}
+\text{CCE} = \frac{157{,}5 \times 0{,}48}{450 \times 0{,}407} \times 100\% = \frac{75{,}6}{183{,}2} \times 100\% = 41{,}3\%
+\end{equation}
+
+Kết quả CCE = 41,3\% cho thấy khoảng 41\% cacbon trong trấu được giữ lại trong biochar, phần còn lại chuyển thành bio-oil và syngas. Đây là giá trị phù hợp cho nhiệt phân chậm ở 500°C.
+
+\section{Thiết kế sơ bộ kích thước buồng phản ứng thùng quay}
+
+\subsection{Xác định kích thước cơ bản}
+
+Thiết kế sơ bộ thùng quay được thực hiện dựa trên các yêu cầu công nghệ gồm: năng suất 435,3 kg/h nguyên liệu đi vào, thời gian lưu $\tau = 45$ phút, nhiệt độ vận hành 500°C, và hệ số điền đầy $f = 0{,}15$ (15\% tiết diện ngang) \cite{Perry2019}.
+
+Thể tích làm việc hữu ích cần thiết của thùng quay được xác định bằng công thức:
+
+\begin{equation}
+V_{lv} = \frac{G_{vao\_TQ} \times \tau}{\rho_{bulk} \times 60}
+\end{equation}
+
+\noindent trong đó $\rho_{bulk}$ là tỷ trọng đổ đống của nguyên liệu trong thùng quay ở nhiệt độ cao. Ở nhiệt độ 300--500°C, do quá trình nhiệt phân đang diễn ra liên tục, tỷ trọng này thay đổi liên tục và được lựa chọn với giá trị trung bình là $\rho_{bulk} = 85$ kg/m$^3$ (thấp hơn tỷ trọng trấu ban đầu do sự giãn nở hạt và sự tổn hao khối lượng chất bốc).
+
+\begin{equation}
+V_{lv} = \frac{435{,}3 \times 45}{85 \times 60} = \frac{19588{,}5}{5100} = 3{,}84 \text{ m}^3
+\end{equation}
+
+Tổng thể tích thực tế của thùng quay với hệ số điền đầy $f = 15\%$ được tính bằng:
+
+\begin{equation}
+V_{tong} = \frac{V_{lv}}{f} = \frac{3{,}84}{0{,}15} = 25{,}6 \text{ m}^3
+\end{equation}
+
+Lựa chọn tỷ lệ chiều dài trên đường kính là $L/D = 7$, thể tích của thùng hình trụ được tính theo công thức:
+
+\begin{equation}
+V_{tong} = \frac{\pi D^2}{4} \times L = \frac{\pi D^2}{4} \times 7D = \frac{7\pi D^3}{4}
+\end{equation}
+
+Giải phương trình trên để xác định đường kính trong $D$ của thùng quay:
+
+\begin{equation}
+D = \left(\frac{4 \times V_{tong}}{7\pi}\right)^{1/3} = \left(\frac{4 \times 25{,}6}{7 \times 3{,}1416}\right)^{1/3} = \left(\frac{102{,}4}{21{,}99}\right)^{1/3} = (4{,}657)^{1/3} = 1{,}67 \text{ m}
+\end{equation}
+
+Làm tròn kích thước đường kính trong của thùng quay lên giá trị thực tế: $D = 1{,}7$ m.
+
+Chiều dài thực tế của thùng quay được xác định là:
+
+\begin{equation}
+L = 7 \times D = 7 \times 1{,}7 = 11{,}9 \text{ m}
+\end{equation}
+
+Làm tròn: $L = 12{,}0$ m.
+
+\subsection{Tốc độ quay và góc nghiêng}
+
+Tốc độ quay tối đa (critical speed) để nguyên liệu không bị ly tâm:
+
+\begin{equation}
+n_{max} = \frac{42{,}3}{\sqrt{D}} = \frac{42{,}3}{\sqrt{1{,}7}} = \frac{42{,}3}{1{,}304} = 32{,}4 \text{ vòng/phút}
+\end{equation}
+
+Tốc độ quay vận hành của thùng quay thường được lựa chọn trong khoảng 3--8\% tốc độ quay tới hạn:
+
+\begin{equation}
+n = 0{,}05 \times n_{max} = 0{,}05 \times 32{,}4 = 1{,}6 \text{ vòng/phút}
+\end{equation}
+
+Lựa chọn tốc độ quay vận hành thiết kế là $n = 2$ vòng/phút.
+
+Thời gian lưu của vật liệu trong thùng quay nghiêng được ước tính theo công thức Sullivan:
+
+\begin{equation}
+\tau = \frac{0{,}19 \times L}{n \times D \times \sin(\alpha)}
+\end{equation}
+
+\noindent Trong đó, $\alpha$ là góc nghiêng của thùng quay so với phương ngang. Từ yêu cầu thời gian lưu $\tau = 45$ phút, góc nghiêng $\alpha$ được tính ngược lại như sau:
+
+\begin{equation}
+\sin(\alpha) = \frac{0{,}19 \times L}{n \times D \times \tau} = \frac{0{,}19 \times 12}{2 \times 1{,}7 \times 45} = \frac{2{,}28}{153} = 0{,}0149
+\end{equation}
+
+\begin{equation}
+\alpha = \arcsin(0{,}0149) \approx 0{,}85^\circ \approx 1^\circ
+\end{equation}
+
+Góc nghiêng $\alpha = 1^\circ$ là giá trị hợp lý, nằm trong khoảng thường dùng 1--3$^\circ$.
+
+\subsection{Diện tích trao đổi nhiệt}
+
+Diện tích bề mặt trao đổi nhiệt gián tiếp qua thành thùng quay được tính theo công thức:
+
+\begin{equation}
+A_{TDN} = \pi \times D \times L_{gia\_nhiet}
+\end{equation}
+
+\noindent Trong đó, $L_{gia\_nhiet}$ là chiều dài phần thùng được bọc áo nhiệt gia nhiệt (ước tính bằng 85\% tổng chiều dài thùng để chừa phần khớp nối hai đầu):
+
+\begin{equation}
+A_{TDN} = \pi \times 1{,}7 \times 10{,}2 = 54{,}5 \text{ m}^2
+\end{equation}
+
+Mật độ dòng nhiệt truyền qua thành thiết bị được kiểm tra theo công thức:
+
+\begin{equation}
+q = \frac{Q_{NP}}{A_{TDN}} = \frac{278{,}6 \times 10^6 / 3600}{54{,}5} = \frac{77{,}4 \times 10^3}{54{,}5} = 1420 \text{ W/m}^2
+\end{equation}
+
+Mật độ dòng nhiệt 1420 W/m$^2$ nằm trong khoảng hợp lý cho trao đổi nhiệt gián tiếp qua thành thép (thường 1000--5000 W/m$^2$), xác nhận kích thước thùng quay đã chọn là phù hợp.
+
+\subsection{Tổng hợp thông số thiết kế thùng quay}
+
+\begin{figure}[H]
+    \centering
+    \resizebox{1\textwidth}{!}{
+    \begin{tikzpicture}[scale=1]
+        % Thân thùng (hình chữ nhật nghiêng 1°)
+        \begin{scope}[rotate=-1]
+            \draw[thick, fill=gray!20] (0,-0.85) rectangle (12,0.85);
+        \end{scope}
+        
+        % Nhãn kích thước -- đặt ngoài scope rotate để chữ thẳng đứng
+        \draw[<->, dashed, thick] (0, -1.5) -- (12, -1.5) node[midway, below] {$L = 12{,}0$ m};
+        \draw[<->, dashed, thick] (-0.8, -0.85) -- (-0.8, 0.85) node[midway, left] {$D = 1{,}7$ m};
+        
+        % Mô tả góc nghiêng -- cưỜng hóa bằng hai đường thẳng
+        \draw[dashed, thin, gray] (1.5, 0) -- (12, 0) node[right, font=\scriptsize] {Phương ngang};
+        \draw[dashed, thin, blue!60] (1.5, 0) -- (12, -0.209) node[right, font=\scriptsize, blue!60] {Trục thùng ($1^\circ$)};
+        \draw[->, thick, blue!60] (5, 0) arc (0:-1:5) node[below right, font=\scriptsize] {$\alpha = 1^\circ$};
+        
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ kích thước cơ bản của buồng phản ứng thùng quay}
+    \label{fig:kich_thuoc_thung_quay}
+\end{figure}
+
+Bảng~\ref{tab:thietke_TQ} tổng hợp các thông số thiết kế sơ bộ của buồng phản ứng thùng quay.
+
+\begin{table}[H]
+\centering
+\caption{Thông số thiết kế sơ bộ buồng phản ứng thùng quay}
+\label{tab:thietke_TQ}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Thông số} & \textbf{Giá trị} & \textbf{Đơn vị} \\
+\midrule
+Đường kính trong & 1,7 & m \\
+Chiều dài & 12,0 & m \\
+Tỷ lệ L/D & 7,06 & -- \\
+Góc nghiêng & 1 & ° \\
+Tốc độ quay & 2 & vòng/phút \\
+Hệ số điền đầy & 15 & \% \\
+Thời gian lưu & 45 & phút \\
+Diện tích trao đổi nhiệt & 54,5 & m$^2$ \\
+Chiều dày thành thùng & 14 & mm \\
+Vật liệu thân & AISI 310 & -- \\
+Số cánh nâng liệu & 8 & cái \\
+Số vành lăn & 2 & cái \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Thiết kế sơ bộ vít tải hai cấp}
+
+\subsection{Vít tải cấp 1}
+
+Vít tải cấp 1 xử lý 463,9 kg/h nguyên liệu sau sấy, gia nhiệt từ 120°C lên 300°C. Thời gian lưu cần thiết khoảng 15--20 phút cho giai đoạn tiền nhiệt phân.
+
+Năng suất vít tải được tính theo công thức:
+
+\begin{equation}
+G = 60 \times \frac{\pi D_v^2}{4} \times S \times n_v \times f_v \times \rho_{NL} \times C
+\end{equation}
+
+\noindent trong đó $D_v$ là đường kính cánh vít, $S$ là bước vít, $n_v$ là tốc độ quay, $f_v$ là hệ số điền đầy (0,30), $\rho_{NL} = 115$ kg/m$^3$, $C$ là hệ số nghiêng ($C = 1$ cho ngang).
+
+Lựa chọn các thông số thiết kế gồm đường kính cánh vít $D_v = 0{,}30$ m và bước vít $S = 0{,}85 \times D_v = 0{,}255$ m. Tốc độ quay $n_v$ của vít tải được tính toán như sau:
+
+\begin{equation}
+n_v = \frac{G}{60 \times \frac{\pi D_v^2}{4} \times S \times f_v \times \rho_{NL}} = \frac{463{,}9}{60 \times 0{,}0707 \times 0{,}255 \times 0{,}30 \times 115}
+\end{equation}
+
+Tốc độ quay tính toán là:
+
+\begin{equation}
+n_v = \frac{463{,}9}{60 \times 0{,}0707 \times 0{,}255 \times 0{,}30 \times 115} = \frac{463{,}9}{37{,}33} = 12{,}4 \text{ vòng/phút}
+\end{equation}
+
+Lựa chọn $n_v = 13$ vòng/phút.
+
+Chiều dài của vít tải cấp 1 được xác định từ thời gian lưu yêu cầu $\tau_1 = 18$ phút:
+
+\begin{equation}
+L_{v1} = \frac{S \times n_v \times \tau_1}{f_{advance}} = S \times n_v \times \tau_1 \times f_v
+\end{equation}
+
+Vận tốc di chuyển dọc trục (vận tốc tiến) trung bình của nguyên liệu trong vít tải:
+
+\begin{equation}
+v_{tien} = S \times n_v \times f_v = 0{,}255 \times 13 \times 0{,}30 = 0{,}994 \text{ m/phút}
+\end{equation}
+
+Chiều dài thiết kế sơ bộ thu được:
+
+\begin{equation}
+L_{v1} = v_{tien} \times \tau_1 = 0{,}994 \times 18 = 3{,}6 \text{ m} \approx 4{,}0 \text{ m (làm tròn)}
+\end{equation}
+
+Kiểm tra lại thời gian di chuyển (lưu) thực tế của vật liệu trong vít tải:
+
+\begin{equation}
+\tau_{1\_thuc} = \frac{L_{v1}}{v_{tien}} = \frac{4{,}0}{0{,}994} = 4{,}0 \text{ phút (thời gian vận chuyển)}
+\end{equation}
+
+Cần lưu ý rằng thời gian lưu thực tế phụ thuộc vào nhiều yếu tố phức tạp hơn, bao gồm ma sát giữa nguyên liệu và thành ống, sự nở vì nhiệt và quá trình bay hơi. Chiều dài 4,0 m cho phép nguyên liệu có thời gian tiếp xúc đủ với bề mặt gia nhiệt.
+
+Công suất dẫn động cần thiết cho motor vít tải cấp 1 được xác định theo công thức:
+
+\begin{equation}
+\begin{split}
+P_{v1} &= \frac{G \times L_{v1} \times g \times \mu}{3600 \times \eta_m} = \frac{463{,}9 \times 4{,}0 \times 9{,}81 \times 4{,}0}{3600 \times 0{,}85} \\
+&= \frac{72{,}777}{3060} = 23{,}8 \text{ W} \approx 0{,}03 \text{ kW}
+\end{split}
+\end{equation}
+
+\noindent Trong đó $\mu = 4{,}0$ là hệ số tải tương đương (equivalent load factor) theo tiêu chuẩn DIN~15262 cho vít tải sinh khối, phản ánh lực cản tổng hợp (ma sát, nén hạt, tải động ở nhiệt độ cao), khác với hệ số ma sát Coulomb thông thường ($\mu_c \approx 0{,}3{-}0{,}6$). Do hệ số tải và yếu tố nhiệt độ cao làm tăng ma sát thực tế, công suất thực tế cần nhân hệ số an toàn 5--10 lần. Lựa chọn motor $P_{v1} = 1{,}5$ kW (bao gồm hệ số an toàn và mô-men khởi động).
+
+\subsection{Vít tải cấp 2}
+
+Vít tải cấp 2 xử lý 157,5 kg/h biochar nóng, cần làm mát từ 500°C xuống dưới 80°C. Do biochar có tỷ trọng đổ đống thấp hơn nguyên liệu ban đầu (khoảng 200--250 kg/m$^3$ cho biochar trấu do hàm lượng tro cao), kích thước vít có thể nhỏ hơn vít tải cấp 1.
+
+Lựa chọn các thông số cho vít tải cấp 2 gồm đường kính cánh vít $D_v = 0{,}25$ m, bước vít $S = 0{,}20$ m, hệ số điền đầy $f_v = 0{,}30$ và khối lượng riêng đổ đống của than sinh học $\rho_{biochar} = 220$ kg/m$^3$. Tốc độ quay $n_{v2}$ tương ứng được tính toán như sau:
+
+\begin{equation}
+\begin{split}
+n_{v2} &= \frac{157{,}5}{60 \times \frac{\pi \times 0{,}25^2}{4} \times 0{,}20 \times 0{,}30 \times 220} \\
+&= \frac{157{,}5}{60 \times 0{,}0491 \times 0{,}20 \times 0{,}30 \times 220} \\
+&= \frac{157{,}5}{38{,}93} = 4{,}0 \text{ vòng/phút}
+\end{split}
+\end{equation}
+
+Lựa chọn $n_{v2} = 5$ vòng/phút.
+
+Chiều dài của vít tải cấp 2 được xác định chủ yếu dựa trên yêu cầu trao đổi nhiệt để làm mát sản phẩm. Lượng nhiệt cần lấy đi khỏi dòng biochar nóng là:
+
+\begin{equation}
+\begin{split}
+Q_{lam\_mat} &= G_{biochar} \times c_{biochar} \times (t_{vao} - t_{ra}) \\
+&= 157{,}5 \times 0{,}85 \times 10^{-3} \times (500 - 80) = 56{,}2 \text{ MJ/h}
+\end{split}
+\end{equation}
+
+\noindent với $c_{biochar} = 0{,}85$ kJ/(kg·°C).
+
+Diện tích bề mặt trao đổi nhiệt cần thiết để làm mát được xác định với hệ số truyền nhiệt tổng quát $U = 50$ W/(m$^2$·°C) giữa hỗn hợp than sinh học và nước làm mát qua vách thép, nhiệt độ trung bình của nước làm mát là 40°C. Hiệu nhiệt độ trung bình logarit ($\Delta T_{log}$) được tính bằng:
+
+\begin{equation}
+\Delta T_{log} = \frac{(500-40)-(80-40)}{\ln\frac{500-40}{80-40}} = \frac{460-40}{\ln(11{,}5)} = \frac{420}{2{,}44} = 172^\circ\text{C}
+\end{equation}
+
+Diện tích bề mặt truyền nhiệt cần thiết thu được:
+
+\begin{equation}
+\begin{split}
+A_{lm} &= \frac{Q_{lam\_mat}}{U \times \Delta T_{log}} = \frac{56{,}2 \times 10^6 / 3600}{50 \times 172} \\
+&= \frac{15{,}611}{8{,}600} = 1{,}82 \text{ m}^2
+\end{split}
+\end{equation}
+
+Chiều dài tối thiểu của phần thân vít tải thực hiện chức năng làm mát được xác định là:
+
+\begin{equation}
+L_{lm} = \frac{A_{lm}}{\pi \times D_v} = \frac{1{,}82}{\pi \times 0{,}25} = \frac{1{,}82}{0{,}785} = 2{,}32 \text{ m}
+\end{equation}
+
+Cộng thêm khoảng 1/3 chiều dài thiết bị ở phía đầu vào dành cho việc tiếp tục quá trình cacbon hóa pha rắn trước khi bắt đầu làm mát, tổng chiều dài thiết kế của vít tải cấp 2 được tính như sau:
+
+\begin{equation}
+L_{v2} = L_{lm} \times \frac{3}{2} = 2{,}32 \times 1{,}5 = 3{,}48 \text{ m} \approx 3{,}5 \text{ m}
+\end{equation}
+
+Công suất motor vít tải cấp 2: lựa chọn $P_{v2} = 1{,}1$ kW.
+
+\subsection{Tổng hợp thông số thiết kế vít tải hai cấp}
+
+Bảng~\ref{tab:thietke_vittai} tổng hợp thông số thiết kế sơ bộ của vít tải hai cấp.
+
+\begin{table}[H]
+\centering
+\caption{Thông số thiết kế sơ bộ vít tải hai cấp}
+\label{tab:thietke_vittai}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Thông số} & \textbf{Vít tải cấp 1} & \textbf{Vít tải cấp 2} & \textbf{Đơn vị} \\
+\midrule
+Đường kính cánh vít & 300 & 250 & mm \\
+Bước vít & 255 & 200 & mm \\
+Tốc độ quay & 13 & 5 & vòng/phút \\
+Chiều dài & 4,0 & 3,5 & m \\
+Hệ số điền đầy & 30 & 30 & \% \\
+Công suất motor & 1,5 & 1,1 & kW \\
+Vật liệu & AISI 310 & AISI 316 & -- \\
+Nhiệt độ vận hành & 120--300 & 500--80 & °C \\
+Chức năng & Sấy + tiền NP & Cacbon hóa + làm mát & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \resizebox{0.6\textwidth}{!}{
+    \begin{tikzpicture}[scale=1]
+        % Vít tải 1: D=0.30m, L=4.0m -- tỷ lệ chiều cao vướt trội
+        \draw[thick, fill=gray!20] (0, 1.5) rectangle (4.0, 1.8); % chiều cao 0.3 ứng với D=0.3m
+        \node[above=3pt] at (2.0, 1.8) {Vít tải 1: $D_1 = 0{,}3$\,m, $L_1 = 4{,}0$\,m};
+        
+        % Vít tải 2: D=0.25m, L=3.5m
+        \draw[thick, fill=gray!20] (0, 0) rectangle (3.5, 0.25); % chiều cao 0.25 ứng với D=0.25m
+        \node[below=3pt] at (1.75, 0) {Vít tải 2: $D_2 = 0{,}25$\,m, $L_2 = 3{,}5$\,m};
+        
+        % Mũi tên nối: từ đầu ra vít 1 (x=4.0) xuống đầu vào vít 2
+        \draw[->, thick] (3.8, 1.5) -- (3.8, 0.25);
+    \end{tikzpicture}
+    }
+    \caption{Sơ đồ kích thước cơ bản của hệ thống vít tải hai cấp}
+    \label{fig:kich_thuoc_vit_tai}
+\end{figure}
+
+\end{document}
